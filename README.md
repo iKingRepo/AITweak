@@ -7,7 +7,7 @@ AI 生成的越狱插件源 · AI-generated jailbreak tweaks
 在 Sileo / Zebra / Cydia 中添加：
 
 ```
-https://jk-gl.github.io/AI-Tweak/
+https://ikingrepo.github.io/AITweak/
 ```
 
 ## 发布新插件（一步搞定）
