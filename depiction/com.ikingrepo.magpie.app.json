@@ -1,0 +1,70 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.1",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 18,
+          "itemSize": "{196, 469}",
+          "screenshots": [
+            {
+              "url": "https://ikingrepo.github.io/AITweak/shots/magpie-first.jpg",
+              "accessibilityText": "第一次打开"
+            },
+            {
+              "url": "https://ikingrepo.github.io/AITweak/shots/magpie-installing.jpg",
+              "accessibilityText": "安装中"
+            },
+            {
+              "url": "https://ikingrepo.github.io/AITweak/shots/magpie-running.jpg",
+              "accessibilityText": "运行中"
+            },
+            {
+              "url": "https://ikingrepo.github.io/AITweak/shots/magpie-stopped.jpg",
+              "accessibilityText": "关闭运行"
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### Magpie 引擎的 iOS 图形管理外壳\n\n把原本只跑在 macOS 上的 Magpie 引擎完整移植到 iOS，App 侧负责启停、端口、备份恢复、渠道更新与供应商管理。\n\n#### 首次使用\n\n安装后打开 **Magpie 引擎管理** → 点「安装引擎」→ 等待引擎下载安装完成即可启动网关。安装包约 300 KB，引擎约 103.5 MB 在线下载（以当前渠道显示为准）。"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **完整管理外壳**：引擎启停、端口、备份恢复、渠道更新与供应商管理\n- **在线安装引擎**：按官方渠道 usemagpie.ai 下载安装，也支持已有的引擎实例\n- **三渠道更新**：尝鲜 / 每日 / 稳定随时切换，检查与更新引擎版本\n- **自动备份**：定时备份插件、供应商与配置，支持一键备份 / 恢复\n- **面板与密码**：一键打开 / 复制面板、复制网关与访问密码\n- **RootHide 适配**：支持隐根 RootHide / 无根 rootless（arm64 / arm64e）\n\n本包只含管理外壳，不含引擎二进制。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "信息"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "维护作者",
+          "text": "iKingRepo"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "上游作者",
+          "text": "yetone / Magpie"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "支持系统",
+          "text": "iOS 15.0+"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "最后更新",
+          "text": "2026-12-20"
+        }
+      ]
+    }
+  ]
+}
