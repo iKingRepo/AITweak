@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#eef1f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111318" media="(prefers-color-scheme: dark)">
+<title>AI Tweak · 越狱插件源</title>
+<style>
+  :root {
+    --bg: #eef1f7;
+    --bg2: #e4e9f4;
+    --card: rgba(255,255,255,.78);
+    --card-solid: #fff;
+    --line: rgba(15,23,42,.08);
+    --text: #0f172a;
+    --sub: #64748b;
+    --chip: rgba(59,130,246,.11);
+    --chip-text: #2563eb;
+    --accent: #3b82f6;
+    --accent2: #06b6d4;
+    --shadow: 0 8px 28px rgba(15,23,42,.08), 0 1px 2px rgba(15,23,42,.04);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0c0e13;
+      --bg2: #141822;
+      --card: rgba(28,32,42,.78);
+      --card-solid: #1c202a;
+      --line: rgba(255,255,255,.08);
+      --text: #f1f5f9;
+      --sub: #94a3b8;
+      --chip: rgba(96,165,250,.16);
+      --chip-text: #93c5fd;
+      --accent: #60a5fa;
+      --accent2: #22d3ee;
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+    }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+    color: var(--text);
+    background:
+      radial-gradient(1200px 600px at 15% -10%, rgba(59,130,246,.22), transparent 60%),
+      radial-gradient(900px 500px at 100% 0%, rgba(6,182,212,.16), transparent 55%),
+      linear-gradient(180deg, var(--bg), var(--bg2));
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: calc(24px + env(safe-area-inset-top)) 16px calc(36px + env(safe-area-inset-bottom));
+  }
+  .wrap { max-width: 680px; margin: 0 auto; }
+  header { text-align: center; padding: 18px 0 22px; }
+  .icon {
+    width: 86px; height: 86px; border-radius: 21px;
+    box-shadow: 0 12px 28px rgba(37,99,235,.26), 0 2px 6px rgba(0,0,0,.08);
+    background: #1e293b;
+  }
+  h1 { font-size: 28px; letter-spacing: -.02em; margin: 14px 0 6px; }
+  .sub { color: var(--sub); font-size: 14px; margin: 0; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 12px; font-weight: 600; color: var(--chip-text);
+    background: var(--chip); padding: 5px 10px; border-radius: 999px; margin-top: 10px;
+  }
+  .card {
+    background: var(--card);
+    -webkit-backdrop-filter: blur(18px) saturate(160%);
+    backdrop-filter: blur(18px) saturate(160%);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    padding: 16px;
+    margin-bottom: 14px;
+  }
+  .label { font-size: 12px; font-weight: 700; color: var(--sub); letter-spacing: .06em; text-transform: uppercase; margin: 0 2px 10px; }
+  .urlrow {
+    display: flex; align-items: center; gap: 8px;
+    background: var(--card-solid); border: 1px solid var(--line);
+    border-radius: 13px; padding: 11px 12px; margin-bottom: 12px;
+  }
+  .urlrow code {
+    flex: 1; min-width: 0; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 13px; word-break: break-all; color: var(--text);
+  }
+  .btn {
+    appearance: none; border: 0; cursor: pointer; font-family: inherit;
+    border-radius: 12px; font-size: 14px; font-weight: 600;
+    padding: 10px 14px; text-decoration: none;
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  }
+  .btn.small { padding: 7px 11px; font-size: 13px; border-radius: 10px; }
+  .btn.ghost { background: var(--chip); color: var(--chip-text); }
+  .btn.primary {
+    background: linear-gradient(135deg, #3b82f6, #06b6d4);
+    color: #fff; width: 100%; padding: 13px; font-size: 16px;
+    box-shadow: 0 8px 20px rgba(37,99,235,.28);
+  }
+  .btn.primary:active { transform: scale(.985); }
+  .hint { font-size: 12px; color: var(--sub); margin: 10px 2px 0; line-height: 1.55; }
+  .pkg { display: flex; gap: 13px; }
+  .pkg + .pkg { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
+  .pkg-ico { width: 58px; height: 58px; border-radius: 15px; flex: none; background: var(--bg2); object-fit: cover; }
+  .pkg-main { flex: 1; min-width: 0; }
+  .pkg-title { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; margin: 0 0 3px; font-size: 17px; font-weight: 700; }
+  .ver { font-size: 12px; font-weight: 600; color: var(--chip-text); background: var(--chip); padding: 2px 7px; border-radius: 7px; }
+  .pkg-id { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: var(--sub); margin-bottom: 7px; }
+  .pkg-desc { font-size: 13px; line-height: 1.55; color: var(--text); opacity: .86; margin: 0 0 11px; white-space: pre-line; }
+  .dl { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 600; padding: 6px 10px; border-radius: 9px; background: var(--chip); color: var(--chip-text); text-decoration: none; }
+  .shots { display: flex; gap: 12px; overflow-x: auto; padding: 2px 2px 6px; -webkit-overflow-scrolling: touch; }
+  .shots img { width: 185px; border-radius: 16px; border: 1px solid var(--line); box-shadow: var(--shadow); flex: none; }
+  footer { text-align: center; font-size: 12px; color: var(--sub); line-height: 1.8; padding-top: 6px; }
+  footer a { color: var(--chip-text); text-decoration: none; }
+  .toast {
+    position: fixed; left: 50%; bottom: calc(26px + env(safe-area-inset-bottom));
+    transform: translate(-50%, 16px); opacity: 0; pointer-events: none;
+    background: rgba(15,23,42,.92); color: #fff; font-size: 13px; font-weight: 600;
+    padding: 10px 16px; border-radius: 999px; transition: .22s ease; z-index: 9;
+  }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+  .empty { color: var(--sub); font-size: 13px; text-align: center; padding: 12px 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="icon" src="CydiaIcon.png" alt="AI Tweak">
+    <h1>AI Tweak</h1>
+    <p class="sub">AI 生成的越狱插件源 · AI-generated jailbreak tweaks</p>
+    <div class="badge">● 源在线 · stable</div>
+  </header>
+
+  <section class="card">
+    <p class="label">源地址</p>
+    <div class="urlrow">
+      <code id="srcUrl">https://ikingrepo.github.io/AITweak/</code>
+      <button class="btn small ghost" id="copyBtn" type="button">复制</button>
+    </div>
+    <a class="btn primary" id="sileoBtn" href="sileo://source/https://ikingrepo.github.io/AITweak/">在 Sileo 中添加源</a>
+    <p class="hint">Zebra / Cydia 用户请复制上方地址手动添加 · 支持 iOS 15+ · iphoneos-arm / arm64 / arm64e</p>
+  </section>
+
+  <section class="card">
+    <p class="label">插件 <span id="pkgCount"></span></p>
+    <div id="pkgList"><div class="empty">正在读取源索引…</div></div>
+  </section>
+
+  <section class="card">
+    <p class="label">ZZIOSieve 截图</p>
+    <div class="shots">
+      <img src="shots/shot1.png" alt="搜索页" loading="lazy">
+      <img src="shots/shot2.png" alt="结果页" loading="lazy">
+    </div>
+  </section>
+
+  <footer>
+    由 <strong>iKing</strong> 维护 · <a href="https://github.com/iKingRepo/AITweak">GitHub 仓库</a><br>
+    Packages 索引由 GitHub Actions 自动生成
+  </footer>
+</div>
+<div class="toast" id="toast">已复制源地址</div>
+
+<script>
+(function () {
+  var SRC = 'https://ikingrepo.github.io/AITweak/';
+  var toastTimer;
+  function toast(msg) {
+    var el = document.getElementById('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { el.classList.remove('show'); }, 1800);
+  }
+  function copyText(t) {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(t).catch(function () { fallbackCopy(t); });
+    }
+    fallbackCopy(t);
+  }
+  function fallbackCopy(t) {
+    var ta = document.createElement('textarea');
+    ta.value = t; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyBtn').addEventListener('click', function () {
+    copyText(SRC);
+    toast('已复制源地址');
+  });
+
+  function parsePackages(text) {
+    var out = {}, stanzas = text.replace(/\r\n/g, '\n').split(/\n\s*\n/);
+    stanzas.forEach(function (st) {
+      var obj = {}, key = null;
+      st.split('\n').forEach(function (line) {
+        if (/^\s/.test(line) && key) { obj[key] += '\n' + line.trim(); return; }
+        var i = line.indexOf(':');
+        if (i < 0) return;
+        key = line.slice(0, i).trim();
+        obj[key] = line.slice(i + 1).trim();
+      });
+      if (!obj.Package) return;
+      var p = out[obj.Package];
+      if (!p) { out[obj.Package] = { id: obj.Package, name: obj.Name || obj.Package, version: obj.Version || '', desc: obj.Description || '', icon: obj.Icon || '', arches: [] }; p = out[obj.Package]; }
+      p.arches.push({ arch: obj.Architecture || 'iphoneos-arm64', file: obj.Filename || '', size: parseInt(obj.Size || '0', 10) || 0 });
+      if (obj.Name) p.name = obj.Name;
+      if (obj.Version) p.version = obj.Version;
+      if (obj.Description) p.desc = obj.Description;
+    });
+    return Object.keys(out).map(function (k) { return out[k]; });
+  }
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; });
+  }
+  function fmtSize(n) {
+    if (!n) return '';
+    if (n > 1048576) return (n / 1048576).toFixed(1) + ' MB';
+    return Math.round(n / 1024) + ' KB';
+  }
+  function archLabel(a) {
+    if (/arm64e/.test(a)) return '无根 arm64e';
+    if (/arm64/.test(a)) return '无根 arm64';
+    return 'rootful';
+  }
+  function render(pkgs) {
+    var list = document.getElementById('pkgList');
+    document.getElementById('pkgCount').textContent = '· ' + pkgs.length;
+    if (!pkgs.length) { list.innerHTML = '<div class="empty">暂无插件</div>'; return; }
+    list.innerHTML = pkgs.map(function (p) {
+      var dl = p.arches.map(function (a) {
+        if (!a.file) return '';
+        return '<a class="chip" href="' + esc(a.file) + '" download>⬇ ' + esc(archLabel(a.arch)) + (a.size ? ' · ' + fmtSize(a.size) : '') + '</a>';
+      }).join('');
+      return '<div class="pkg">' +
+        '<img class="pkg-ico" src="' + esc(p.icon || 'CydiaIcon128.png') + '" alt="" onerror="this.src=\'CydiaIcon128.png\'">' +
+        '<div class="pkg-main">' +
+          '<div class="pkg-title">' + esc(p.name) + '<span class="ver">v' + esc(p.version) + '</span></div>' +
+          '<div class="pkg-id">' + esc(p.id) + '</div>' +
+          '<p class="pkg-desc">' + esc(p.desc) + '</p>' +
+          '<div class="dl">' + dl + '<a class="chip" href="sileo://package/' + encodeURIComponent(p.id) + '">在 Sileo 中打开</a></div>' +
+        '</div></div>';
+    }).join('');
+  }
+  fetch('./Packages?_=' + Date.now(), { cache: 'no-store' })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+    .then(function (t) { render(parsePackages(t)); })
+    .catch(function () {
+      var el = document.getElementById('pkgList');
+      el.innerHTML = '<div class="empty">索引读取失败，可直接在 Sileo 中添加源查看插件。</div>';
+    });
+})();
+</script>
+</body>
+</html>
