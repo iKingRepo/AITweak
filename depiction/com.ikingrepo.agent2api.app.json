@@ -56,7 +56,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "1.8"
+          "text": "1.9"
         },
         {
           "class": "DepictionTableTextView",
@@ -86,7 +86,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "最后更新",
-          "text": "2026-12-19"
+          "text": "2026-12-20"
         }
       ]
     }
