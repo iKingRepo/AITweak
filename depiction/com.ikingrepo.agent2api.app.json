@@ -1,0 +1,90 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.1",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 18,
+          "itemSize": "{196, 469}",
+          "screenshots": [
+            {
+              "url": "https://ikingrepo.github.io/AITweak/shots/agent2api-light.jpg",
+              "accessibilityText": "主界面 · 浅色"
+            },
+            {
+              "url": "https://ikingrepo.github.io/AITweak/shots/agent2api-dark.jpg",
+              "accessibilityText": "主界面 · 深色"
+            },
+            {
+              "url": "https://ikingrepo.github.io/AITweak/shots/agent2api-installing.jpg",
+              "accessibilityText": "在线更新引擎"
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### Agent2API iOS 移植版"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "把 **Agent2API** 网关引擎带到 iPhone 的 Magpie 式管理 App。安装本包后打开 App，点「安装 / 更新」即可在线下载并安装引擎（约 27.6 MB），无需电脑。\n\n- **一站式管理**：网关服务开关、引擎版本检查、在线安装 / 更新 / 卸载\n- **App 内嵌面板**：点「打开面板」直接在 App 内进入 Agent2API 控制面板\n- **一键复制**：面板地址 `127.0.0.1:3065`、网关地址 `127.0.0.1:3065/v1`\n- **引擎托管**：引擎作为 App 后端子进程运行，意外退出自动拉起，长期稳定\n- **在线安装**：GitHub Release 下载，支持镜像加速、断点续传与 sha256 校验\n- **RootHide 适配**：支持隐根 RootHide / 无根 rootless（arm64 / arm64e）"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "> 首次使用：打开 **Agent2API 引擎管理** → 点「安装 / 更新」→ 等待引擎下载安装完成即可启动网关。"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "信息"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "iKingRepo"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "1.8"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "支持系统",
+          "text": "iOS 15.0 及以上"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "架构",
+          "text": "iphoneos-arm64 / iphoneos-arm64e"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "运行环境",
+          "text": "RootHide 隐根 / 无根 rootless"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包名",
+          "text": "com.ikingrepo.agent2api.app"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包大小",
+          "text": "约 100 KB（引擎在线下载）"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "最后更新",
+          "text": "2026-12-19"
+        }
+      ]
+    }
+  ]
+}
