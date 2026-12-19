@@ -12,16 +12,20 @@
           "itemSize": "{196, 469}",
           "screenshots": [
             {
-              "url": "https://ikingrepo.github.io/AITweak/shots/agent2api-light.jpg",
-              "accessibilityText": "主界面 · 浅色"
-            },
-            {
-              "url": "https://ikingrepo.github.io/AITweak/shots/agent2api-dark.jpg",
-              "accessibilityText": "主界面 · 深色"
+              "url": "https://ikingrepo.github.io/AITweak/shots/agent2api-first.jpg",
+              "accessibilityText": "第一次打开"
             },
             {
               "url": "https://ikingrepo.github.io/AITweak/shots/agent2api-installing.jpg",
-              "accessibilityText": "在线更新引擎"
+              "accessibilityText": "安装中"
+            },
+            {
+              "url": "https://ikingrepo.github.io/AITweak/shots/agent2api-running.jpg",
+              "accessibilityText": "安装好运行中"
+            },
+            {
+              "url": "https://ikingrepo.github.io/AITweak/shots/agent2api-updating.jpg",
+              "accessibilityText": "更新中"
             }
           ]
         },
@@ -35,7 +39,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "> 首次使用：打开 **Agent2API 引擎管理** → 点「安装 / 更新」→ 等待引擎下载安装完成即可启动网关。"
+          "markdown": "> 首次使用：安装后打开 **Agent2API 引擎管理** → 点「安装」→ 等待引擎下载安装完成即可启动网关。安装包约 100 KB，引擎约 27.6 MB 在线下载。"
         },
         {
           "class": "DepictionSeparatorView"
@@ -57,27 +61,27 @@
         {
           "class": "DepictionTableTextView",
           "title": "支持系统",
-          "text": "iOS 15.0 及以上"
+          "text": "iOS 15.0+"
         },
         {
           "class": "DepictionTableTextView",
           "title": "架构",
-          "text": "iphoneos-arm64 / iphoneos-arm64e"
+          "text": "arm64 / arm64e"
         },
         {
           "class": "DepictionTableTextView",
           "title": "运行环境",
-          "text": "RootHide 隐根 / 无根 rootless"
+          "text": "隐根 / 无根"
         },
         {
           "class": "DepictionTableTextView",
           "title": "包名",
-          "text": "com.ikingrepo.agent2api.app"
+          "text": "agent2api.app"
         },
         {
           "class": "DepictionTableTextView",
           "title": "包大小",
-          "text": "约 100 KB（引擎在线下载）"
+          "text": "~100 KB"
         },
         {
           "class": "DepictionTableTextView",

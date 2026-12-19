@@ -6,6 +6,8 @@
 <meta name="theme-color" content="#eef1f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111318" media="(prefers-color-scheme: dark)">
 <title>AI Tweak · 越狱插件源</title>
+<link rel="icon" type="image/png" href="icons/agent2api.png">
+<link rel="apple-touch-icon" href="icons/agent2api.png">
 <style>
   :root {
     --bg: #eef1f7;
@@ -100,7 +102,8 @@
   .btn.primary:active { transform: scale(.985); }
   .hint { font-size: 12px; color: var(--sub); margin: 10px 2px 0; line-height: 1.55; }
   .pkg { display: flex; gap: 13px; }
-  .pkg + .pkg { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
+  .pkg-card { padding-bottom: 14px; }
+  .pkg-shots { margin-top: 14px; display: none; }
   .pkg-ico { width: 58px; height: 58px; border-radius: 15px; flex: none; background: var(--bg2); object-fit: cover; }
   .pkg-main { flex: 1; min-width: 0; }
   .pkg-title { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; margin: 0 0 3px; font-size: 17px; font-weight: 700; }
@@ -126,7 +129,7 @@
 <body>
 <div class="wrap">
   <header>
-    <img class="icon" src="CydiaIcon.png" alt="AI Tweak">
+    <img class="icon" src="icons/agent2api.png" alt="Agent2API 引擎管理">
     <h1>AI Tweak</h1>
     <p class="sub">AI 生成的越狱插件源 · AI-generated jailbreak tweaks</p>
     <div class="badge">● 源在线 · stable</div>
@@ -142,27 +145,8 @@
     <p class="hint">Zebra / Cydia 用户请复制上方地址手动添加 · 支持 iOS 15+ · iphoneos-arm / arm64 / arm64e</p>
   </section>
 
-  <section class="card">
-    <p class="label">插件 <span id="pkgCount"></span></p>
-    <div id="pkgList"><div class="empty">正在读取源索引…</div></div>
-  </section>
-
-  <section class="card">
-    <p class="label">Agent2API 引擎管理 截图</p>
-    <div class="shots">
-      <img src="shots/agent2api-light.jpg" alt="主界面" loading="lazy">
-      <img src="shots/agent2api-dark.jpg" alt="深色界面" loading="lazy">
-      <img src="shots/agent2api-installing.jpg" alt="在线更新引擎" loading="lazy">
-    </div>
-  </section>
-
-  <section class="card">
-    <p class="label">ZZIOSieve 截图</p>
-    <div class="shots">
-      <img src="shots/shot1.png" alt="搜索页" loading="lazy">
-      <img src="shots/shot2.png" alt="结果页" loading="lazy">
-    </div>
-  </section>
+  <p class="label" style="margin:2px 4px 10px;">插件 <span id="pkgCount"></span></p>
+  <div id="pkgList"><div class="card"><div class="empty">正在读取源索引…</div></div></div>
 
   <footer>
     由 <strong>iKing</strong> 维护 · <a href="https://github.com/iKingRepo/AITweak">GitHub 仓库</a><br>
@@ -213,7 +197,8 @@
       });
       if (!obj.Package) return;
       var p = out[obj.Package];
-      if (!p) { out[obj.Package] = { id: obj.Package, name: obj.Name || obj.Package, version: obj.Version || '', desc: obj.Description || '', icon: obj.Icon || '', arches: [] }; p = out[obj.Package]; }
+      if (!p) { out[obj.Package] = { id: obj.Package, name: obj.Name || obj.Package, version: obj.Version || '', desc: obj.Description || '', icon: obj.Icon || '', depiction: obj.SileoDepiction || '', arches: [] }; p = out[obj.Package]; }
+      if (obj.SileoDepiction) p.depiction = obj.SileoDepiction;
       p.arches.push({ arch: obj.Architecture || 'iphoneos-arm64', file: obj.Filename || '', size: parseInt(obj.Size || '0', 10) || 0 });
       if (obj.Name) p.name = obj.Name;
       if (obj.Version) p.version = obj.Version;
@@ -237,28 +222,56 @@
   function render(pkgs) {
     var list = document.getElementById('pkgList');
     document.getElementById('pkgCount').textContent = '· ' + pkgs.length;
-    if (!pkgs.length) { list.innerHTML = '<div class="empty">暂无插件</div>'; return; }
-    list.innerHTML = pkgs.map(function (p) {
+    if (!pkgs.length) { list.innerHTML = '<div class="card"><div class="empty">暂无插件</div></div>'; return; }
+    list.innerHTML = pkgs.map(function (p, idx) {
       var dl = p.arches.map(function (a) {
         if (!a.file) return '';
         return '<a class="chip" href="' + esc(a.file) + '" download>⬇ ' + esc(archLabel(a.arch)) + (a.size ? ' · ' + fmtSize(a.size) : '') + '</a>';
       }).join('');
-      return '<div class="pkg">' +
-        '<img class="pkg-ico" src="' + esc(p.icon || 'CydiaIcon128.png') + '" alt="" onerror="this.src=\'CydiaIcon128.png\'">' +
-        '<div class="pkg-main">' +
-          '<div class="pkg-title">' + esc(p.name) + '<span class="ver">v' + esc(p.version) + '</span></div>' +
-          '<div class="pkg-id">' + esc(p.id) + '</div>' +
-          '<p class="pkg-desc">' + esc(p.desc) + '</p>' +
-          '<div class="dl">' + dl + '<a class="chip" href="sileo://package/' + encodeURIComponent(p.id) + '">在 Sileo 中打开</a></div>' +
-        '</div></div>';
+      return '<section class="card pkg-card">' +
+        '<div class="pkg">' +
+          '<img class="pkg-ico" src="' + esc(p.icon || 'CydiaIcon128.png') + '" alt="" onerror="this.src=\'CydiaIcon128.png\'">' +
+          '<div class="pkg-main">' +
+            '<div class="pkg-title">' + esc(p.name) + '<span class="ver">v' + esc(p.version) + '</span></div>' +
+            '<div class="pkg-id">' + esc(p.id) + '</div>' +
+            '<p class="pkg-desc">' + esc(p.desc) + '</p>' +
+            '<div class="dl">' + dl + '<a class="chip" href="sileo://package/' + encodeURIComponent(p.id) + '">在 Sileo 中打开</a></div>' +
+          '</div>' +
+        '</div>' +
+        '<div class="shots pkg-shots" data-idx="' + idx + '"></div>' +
+      '</section>';
     }).join('');
+    loadShots(pkgs);
+  }
+  function loadShots(pkgs) {
+    pkgs.forEach(function (p, idx) {
+      if (!p.depiction) return;
+      var url = p.depiction + (p.depiction.indexOf('?') >= 0 ? '&' : '?') + '_=' + Date.now();
+      fetch(url, { cache: 'no-store' })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(function (j) {
+          var shots = [];
+          (j.tabs || []).forEach(function (t) {
+            (t.views || []).forEach(function (v) {
+              if (v.class === 'DepictionScreenshotsView' && v.screenshots) shots = shots.concat(v.screenshots);
+            });
+          });
+          var box = document.querySelector('.pkg-shots[data-idx="' + idx + '"]');
+          if (!box || !shots.length) return;
+          box.innerHTML = shots.map(function (s) {
+            return '<img src="' + esc(s.url) + '" alt="' + esc(s.accessibilityText || '') + '" loading="lazy">';
+          }).join('');
+          box.style.display = 'flex';
+        })
+        .catch(function () {});
+    });
   }
   fetch('./Packages?_=' + Date.now(), { cache: 'no-store' })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
     .then(function (t) { render(parsePackages(t)); })
     .catch(function () {
       var el = document.getElementById('pkgList');
-      el.innerHTML = '<div class="empty">索引读取失败，可直接在 Sileo 中添加源查看插件。</div>';
+      el.innerHTML = '<div class="card"><div class="empty">索引读取失败，可直接在 Sileo 中添加源查看插件。</div></div>';
     });
 })();
 </script>
