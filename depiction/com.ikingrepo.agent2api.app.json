@@ -50,38 +50,18 @@
         },
         {
           "class": "DepictionTableTextView",
-          "title": "作者",
+          "title": "维护作者",
           "text": "iKingRepo"
         },
         {
           "class": "DepictionTableTextView",
-          "title": "版本",
-          "text": "1.9"
+          "title": "上游作者",
+          "text": "aimod-cc / Agent2API"
         },
         {
           "class": "DepictionTableTextView",
           "title": "支持系统",
           "text": "iOS 15.0+"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "架构",
-          "text": "arm64 / arm64e"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "运行环境",
-          "text": "隐根 / 无根"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "包名",
-          "text": "agent2api.app"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "包大小",
-          "text": "~100 KB"
         },
         {
           "class": "DepictionTableTextView",
