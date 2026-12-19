@@ -259,7 +259,7 @@
           var box = document.querySelector('.pkg-shots[data-idx="' + idx + '"]');
           if (!box || !shots.length) return;
           box.innerHTML = shots.map(function (s) {
-            return '<img src="' + esc(s.url) + '" alt="' + esc(s.accessibilityText || '') + '" loading="lazy">';
+            return '<img src="' + esc(s.url) + '" alt="' + esc(s.accessibilityText || '') + '">';
           }).join('');
           box.style.display = 'flex';
         })
