@@ -1,6 +1,6 @@
 Package: com.ikingrepo.agent2api.app
 Name: Agent2API 引擎管理
-Version: 1.9
+Version: 1.9.1
 Architecture: iphoneos-arm64
 Description: Agent2API 引擎管理（Magpie 式 App，不含引擎二进制）
  - 头部状态 / 网关端口启停 / 引擎版本与在线安装页
@@ -13,16 +13,16 @@ Section: Utilities
 Depends: firmware (>= 15.0), python3, nodejs22-ios-roothide | nodejs22-ios-rootless | nodejs22 | nodejs | node
 Icon: https://ikingrepo.github.io/AITweak/icons/agent2api.png
 SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.ikingrepo.agent2api.app.json
-Filename: debs/com.ikingrepo.agent2api.app_1.9_iphoneos-arm64.deb
-Size: 102816
-MD5sum: f5ade61c2f36bd06dea9753cd0af7615
-SHA1: 1f7cee26e5b387213f2dfac313ef4fd2f8525bd4
-SHA256: 07c32cc5349e962f764f3be4b6bc0676ff6b36dbe6b89fdc64aabc96cec681ad
+Filename: debs/com.ikingrepo.agent2api.app_1.9.1_iphoneos-arm64.deb
+Size: 103892
+MD5sum: 087da76fd80b6f8a77650f17b9e83cb9
+SHA1: 96824e3382d0ee662857173bbc8d50cc5d370c42
+SHA256: fac695f1d739dff922d0da8efb62f6d5dd949fead39f4e147eebb2d0a768abb0
 Source: AI Tweak
 
 Package: com.ikingrepo.agent2api.app
 Name: Agent2API 引擎管理
-Version: 1.9
+Version: 1.9.1
 Architecture: iphoneos-arm64e
 Description: Agent2API 引擎管理（Magpie 式 App，不含引擎二进制）
  - 头部状态 / 网关端口启停 / 引擎版本与在线安装页
@@ -35,11 +35,11 @@ Section: Utilities
 Depends: firmware (>= 15.0), python3, nodejs22-ios-roothide | nodejs22-ios-rootless | nodejs22 | nodejs | node
 Icon: https://ikingrepo.github.io/AITweak/icons/agent2api.png
 SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.ikingrepo.agent2api.app.json
-Filename: debs/com.ikingrepo.agent2api.app_1.9_iphoneos-arm64e.deb
-Size: 102812
-MD5sum: 90c0ac599ea78d31f75ad1254fc16e63
-SHA1: c8fd11c7b5616c7bd8de86fdec59822e771613f0
-SHA256: 76a696cc580a616f715748f7a7129d5c587360c58f93973c52f2869614793ce7
+Filename: debs/com.ikingrepo.agent2api.app_1.9.1_iphoneos-arm64e.deb
+Size: 103892
+MD5sum: 55629187f380ac5c135b38f4b6dae905
+SHA1: b36ce8b6dc9f7ffebc46e304695dfe623a818da3
+SHA256: 27550f4492db24d3657fffd9daafa1b0141fc7c439f98254b774f18243bfabf2
 Source: AI Tweak
 
 Package: com.zz.filter
