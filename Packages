@@ -14,10 +14,10 @@ Depends: firmware (>= 15.0), python3, nodejs22-ios-roothide | nodejs22-ios-rootl
 Icon: https://ikingrepo.github.io/AITweak/icons/agent2api.png
 SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.ikingrepo.agent2api.app.json
 Filename: debs/com.ikingrepo.agent2api.app_1.9.2_iphoneos-arm64.deb
-Size: 103900
-MD5sum: 498b35caeb21028004c32d64cd3342cc
-SHA1: d54d85cef2f3ff238d728e4c889f88288d5ef7f0
-SHA256: df4ba3aa8390b8de03d144063967be55e10bfd46ef249b3a6602d26cb2f31421
+Size: 103884
+MD5sum: daca021b0f1d528a0a89aa5bcce73093
+SHA1: c5f2bad434e537fb4a771a86cc5d35069be1ba61
+SHA256: 7de114f06e71d73715ff37c9c39a01588d3dae819c1492963ae1aaaec77e41ca
 Source: AI Tweak
 
 Package: com.ikingrepo.agent2api.app
@@ -36,10 +36,10 @@ Depends: firmware (>= 15.0), python3, nodejs22-ios-roothide | nodejs22-ios-rootl
 Icon: https://ikingrepo.github.io/AITweak/icons/agent2api.png
 SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.ikingrepo.agent2api.app.json
 Filename: debs/com.ikingrepo.agent2api.app_1.9.2_iphoneos-arm64e.deb
-Size: 103896
-MD5sum: 20879c863aa65b7a2c7ad488294964cb
-SHA1: 448f78f5c1a0da9cb9f45f062019b28bfe9fd3b7
-SHA256: 6a56a03e1dd6ddf2813163fc1908768fdf9f608e393a56f92da665d51de18fc9
+Size: 103880
+MD5sum: 238c8cc19bece0bb3c664b8cb60d1012
+SHA1: 8a0aa27f6952cfec72477203ff9e83e5e4dcc8fa
+SHA256: f0ddbf54b9c988f8f7a8d48d00044fcf1c496d4c30cf66f0ae56106ccbf73e28
 Source: AI Tweak
 
 Package: com.ikingrepo.magpie.app
