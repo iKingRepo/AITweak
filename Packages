@@ -1,6 +1,6 @@
 Package: com.ikingrepo.agent2api.app
 Name: Agent2API 引擎管理
-Version: 1.9.2
+Version: 1.9.3
 Architecture: iphoneos-arm64
 Description: Agent2API 引擎管理（Magpie 式 App，不含引擎二进制）
  - 头部状态 / 网关端口启停 / 引擎版本与在线安装页
@@ -13,16 +13,16 @@ Section: Utilities
 Depends: firmware (>= 15.0), python3, nodejs22-ios-roothide | nodejs22-ios-rootless | nodejs22 | nodejs | node
 Icon: https://ikingrepo.github.io/AITweak/icons/agent2api.png
 SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.ikingrepo.agent2api.app.json
-Filename: debs/com.ikingrepo.agent2api.app_1.9.2_iphoneos-arm64.deb
-Size: 103884
-MD5sum: daca021b0f1d528a0a89aa5bcce73093
-SHA1: c5f2bad434e537fb4a771a86cc5d35069be1ba61
-SHA256: 7de114f06e71d73715ff37c9c39a01588d3dae819c1492963ae1aaaec77e41ca
+Filename: debs/com.ikingrepo.agent2api.app_1.9.3_iphoneos-arm64.deb
+Size: 107556
+MD5sum: 7f69fa9374bd9a779307f963474f3e64
+SHA1: 55ef6d3bc0c210cf689db4e1183274bac481429b
+SHA256: 9d66abe695877ba4c3fcfde30fb51f07dcd926df8cf5af46ef05e56abb6723b4
 Source: AI Tweak
 
 Package: com.ikingrepo.agent2api.app
 Name: Agent2API 引擎管理
-Version: 1.9.2
+Version: 1.9.3
 Architecture: iphoneos-arm64e
 Description: Agent2API 引擎管理（Magpie 式 App，不含引擎二进制）
  - 头部状态 / 网关端口启停 / 引擎版本与在线安装页
@@ -35,11 +35,11 @@ Section: Utilities
 Depends: firmware (>= 15.0), python3, nodejs22-ios-roothide | nodejs22-ios-rootless | nodejs22 | nodejs | node
 Icon: https://ikingrepo.github.io/AITweak/icons/agent2api.png
 SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.ikingrepo.agent2api.app.json
-Filename: debs/com.ikingrepo.agent2api.app_1.9.2_iphoneos-arm64e.deb
-Size: 103880
-MD5sum: 238c8cc19bece0bb3c664b8cb60d1012
-SHA1: 8a0aa27f6952cfec72477203ff9e83e5e4dcc8fa
-SHA256: f0ddbf54b9c988f8f7a8d48d00044fcf1c496d4c30cf66f0ae56106ccbf73e28
+Filename: debs/com.ikingrepo.agent2api.app_1.9.3_iphoneos-arm64e.deb
+Size: 107556
+MD5sum: ab789c39d3e1a22f85db20adbb45db0e
+SHA1: 6a2b75ab3bacb6848880586ff39b2145f9ef22b7
+SHA256: e199ba778c85a9de3739743706754904e3f62b13b55084ca8d4a0eff25068319
 Source: AI Tweak
 
 Package: com.ikingrepo.magpie.app
