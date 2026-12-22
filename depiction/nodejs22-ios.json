@@ -24,11 +24,6 @@
         },
         {
           "class": "DepictionTableTextView",
-          "title": "运行时",
-          "text": "Node.js 22.12.0 · npm 10.9.0"
-        },
-        {
-          "class": "DepictionTableTextView",
           "title": "安装大小",
           "text": "约 22.8 MB"
         },
@@ -39,8 +34,13 @@
         },
         {
           "class": "DepictionTableTextView",
+          "title": "系统要求",
+          "text": "iOS 14.0+"
+        },
+        {
+          "class": "DepictionTableTextView",
           "title": "依赖",
-          "text": "firmware (>= 14.0), ldid"
+          "text": "ldid"
         },
         {
           "class": "DepictionTableTextView",
