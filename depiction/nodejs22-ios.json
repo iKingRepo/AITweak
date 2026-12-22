@@ -1,0 +1,62 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.1",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### Node.js 22.12.0 for iOS\n\nNode.js 官方运行时 22.12.0，内置 npm 10.9.0。"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 使用\n\n- 安装后在 NewTerm / SSH 运行 `node22 -v`、`npm22 -v`\n- 以 `node22` / `npm22` / `npx22` 并行安装，不与其他 Node 版本冲突\n- 已预签名 iOS entitlements，安装即用"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "22.12.0-27"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "运行时",
+          "text": "Node.js 22.12.0 · npm 10.9.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "安装大小",
+          "text": "约 22.8 MB"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "原包作者",
+          "text": "DaFei（大飞源）"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "依赖",
+          "text": "firmware (>= 14.0), ldid"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "搬运上架",
+          "text": "iKingRepo"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "最后更新",
+          "text": "2026-12-22"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "原包转存自大飞源，版本与二进制保持原样；本源仅补充图标镜像与详情排版。"
+        }
+      ]
+    }
+  ]
+}

@@ -120,3 +120,55 @@ SHA1: a77f873e8852ca465815b064f65dc29f36c3ea70
 SHA256: c3611b7b90be4b9afb90378d0845f1e5731d838d6a47cbd6e2d4f1b995fb707a
 Source: AI Tweak
 
+Package: nodejs22-ios-roothide
+Name: Node.js 22（隐根）
+Version: 22.12.0-27
+Architecture: iphoneos-arm64e
+Section: Development
+Maintainer: DaFei
+Depends: firmware (>= 14.0), ldid
+Icon: https://ikingrepo.github.io/AITweak/icons/nodejs22-ios.jpg
+SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/nodejs22-ios.json
+Description: Node.js 22.12.0 for iOS arm64 (side-by-side as node22)
+ Node.js v22.12.0 runtime compiled for iOS arm64.
+ Installs as node22/npm22/npx22 to avoid conflicts with other Node versions.
+ Includes bundled npm 10.9.0 and pre-signed with iOS entitlements.
+ .
+ Node.js 22.12.0 iOS arm64 运行时。
+ 以 node22/npm22/npx22 安装，不与其他 Node 版本冲突。
+ 内含 npm 10.9.0.
+Priority: optional
+
+Filename: debs/nodejs22-ios-roothide_22.12.0-27_iphoneos-arm64e.deb
+Size: 23862060
+MD5sum: 34e522b9216a5c7eadc99ff56e2fe927
+SHA1: 9df15dd787ad9234980431e6520c68c39243729e
+SHA256: 4a3fa5d540562dc8d3efea3f6ce09cbc84b613a572e809ce7f252e9500da46a3
+Source: AI Tweak
+
+Package: nodejs22-ios-rootless
+Name: Node.js 22（无根）
+Version: 22.12.0-27
+Architecture: iphoneos-arm64
+Section: Development
+Maintainer: DaFei
+Depends: firmware (>= 14.0), ldid
+Icon: https://ikingrepo.github.io/AITweak/icons/nodejs22-ios.jpg
+SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/nodejs22-ios.json
+Description: Node.js 22.12.0 for iOS arm64 (side-by-side as node22)
+ Node.js v22.12.0 runtime compiled for iOS arm64.
+ Installs as node22/npm22/npx22 to avoid conflicts with other Node versions.
+ Includes bundled npm 10.9.0 and pre-signed with iOS entitlements.
+ .
+ Node.js 22.12.0 iOS arm64 运行时。
+ 以 node22/npm22/npx22 安装，不与其他 Node 版本冲突。
+ 内含 npm 10.9.0.
+Priority: optional
+
+Filename: debs/nodejs22-ios-rootless_22.12.0-27_iphoneos-arm64.deb
+Size: 23861800
+MD5sum: 6904e08333d15121d36dcaa7d8eacdea
+SHA1: 8808c80d8cc9d350d64d36119cbe28616503a657
+SHA256: aecca7a8bfde6c958fc0ecb1c32ec084503ccdb181f80e76f31ca3db2d23656b
+Source: AI Tweak
+

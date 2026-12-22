@@ -214,7 +214,8 @@
     if (n > 1048576) return (n / 1048576).toFixed(1) + ' MB';
     return Math.round(n / 1024) + ' KB';
   }
-  function archLabel(a) {
+  function archLabel(a, pkgId) {
+    if (/roothide/i.test(pkgId || '')) return /arm64e/.test(a) ? '隐根 arm64e' : '隐根 arm64';
     if (/arm64e/.test(a)) return '无根 arm64e';
     if (/arm64/.test(a)) return '无根 arm64';
     return 'rootful';
@@ -226,7 +227,7 @@
     list.innerHTML = pkgs.map(function (p, idx) {
       var dl = p.arches.map(function (a) {
         if (!a.file) return '';
-        return '<a class="chip" href="' + esc(a.file) + '" download>⬇ ' + esc(archLabel(a.arch)) + (a.size ? ' · ' + fmtSize(a.size) : '') + '</a>';
+        return '<a class="chip" href="' + esc(a.file) + '" download>⬇ ' + esc(archLabel(a.arch, p.id)) + (a.size ? ' · ' + fmtSize(a.size) : '') + '</a>';
       }).join('');
       return '<section class="card pkg-card">' +
         '<div class="pkg">' +
