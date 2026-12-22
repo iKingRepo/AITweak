@@ -121,7 +121,33 @@ SHA256: c3611b7b90be4b9afb90378d0845f1e5731d838d6a47cbd6e2d4f1b995fb707a
 Source: AI Tweak
 
 Package: nodejs22-ios-roothide
-Name: Node.js 22（隐根）
+Name: Node.js 22
+Version: 22.12.0-27
+Architecture: iphoneos-arm64
+Section: Development
+Maintainer: DaFei
+Depends: firmware (>= 14.0), ldid
+Provides: nodejs22-ios-rootless (= 22.12.0-27)
+Icon: https://ikingrepo.github.io/AITweak/icons/nodejs22-ios.jpg
+SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/nodejs22-ios.json
+Description: Node.js 22.12.0 for iOS arm64 (side-by-side as node22)
+ Node.js v22.12.0 runtime compiled for iOS arm64.
+ Installs as node22/npm22/npx22 to avoid conflicts with other Node versions.
+ Includes bundled npm 10.9.0 and pre-signed with iOS entitlements.
+ .
+ Node.js 22.12.0 iOS arm64 运行时。
+ 以 node22/npm22/npx22 安装，不与其他 Node 版本冲突。
+ 内含 npm 10.9.0.
+Priority: optional
+Filename: debs/nodejs22-ios-roothide_22.12.0-27_iphoneos-arm64.deb
+Size: 23861804
+MD5sum: 6741e1db67b238aa2a604ec98386896d
+SHA1: c635b35c975a7e762cf9d856ac3796825d12fca1
+SHA256: b35493b66bc713796af1c94c98779f01f84cc1a844074a89a9b0d349e213c0f8
+Source: AI Tweak
+
+Package: nodejs22-ios-roothide
+Name: Node.js 22
 Version: 22.12.0-27
 Architecture: iphoneos-arm64e
 Section: Development
@@ -139,34 +165,9 @@ Description: Node.js 22.12.0 for iOS arm64 (side-by-side as node22)
  内含 npm 10.9.0.
 Priority: optional
 Filename: debs/nodejs22-ios-roothide_22.12.0-27_iphoneos-arm64e.deb
-Size: 23862060
-MD5sum: 3fcdb8dee8b6f809f7df6c785af13ce7
-SHA1: 4e40320bb42d22bc17bfc49efc2898330352816e
-SHA256: d490585e05f52bf1d2e48985c11b2f214d69ee36bf797800aaf9148713d4ced7
-Source: AI Tweak
-
-Package: nodejs22-ios-rootless
-Name: Node.js 22（无根）
-Version: 22.12.0-27
-Architecture: iphoneos-arm64
-Section: Development
-Maintainer: DaFei
-Depends: firmware (>= 14.0), ldid
-Icon: https://ikingrepo.github.io/AITweak/icons/nodejs22-ios.jpg
-SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/nodejs22-ios.json
-Description: Node.js 22.12.0 for iOS arm64 (side-by-side as node22)
- Node.js v22.12.0 runtime compiled for iOS arm64.
- Installs as node22/npm22/npx22 to avoid conflicts with other Node versions.
- Includes bundled npm 10.9.0 and pre-signed with iOS entitlements.
- .
- Node.js 22.12.0 iOS arm64 运行时。
- 以 node22/npm22/npx22 安装，不与其他 Node 版本冲突。
- 内含 npm 10.9.0.
-Priority: optional
-Filename: debs/nodejs22-ios-rootless_22.12.0-27_iphoneos-arm64.deb
-Size: 23861800
-MD5sum: 4f9fdf28271f2b06d45933be37bd1dce
-SHA1: 9a683fa64e71269e446445542154c0d6661f8f6d
-SHA256: 5629f4b31c5ef232564748092da8af93625e7661ea731dc01b65b2bdb8a66cec
+Size: 23862052
+MD5sum: c4c13a4b288e8473f1e32e86a824b8c5
+SHA1: 80a0e14f592ae8666edadbff95ad03feb1087a02
+SHA256: 29477cc0c8767b97ac7db0ac046cc741d861947c2aa1c5f5d2294a15feab0534
 Source: AI Tweak
 
