@@ -138,12 +138,11 @@ Description: Node.js 22.12.0 for iOS arm64 (side-by-side as node22)
  以 node22/npm22/npx22 安装，不与其他 Node 版本冲突。
  内含 npm 10.9.0.
 Priority: optional
-
 Filename: debs/nodejs22-ios-roothide_22.12.0-27_iphoneos-arm64e.deb
 Size: 23862060
-MD5sum: 34e522b9216a5c7eadc99ff56e2fe927
-SHA1: 9df15dd787ad9234980431e6520c68c39243729e
-SHA256: 4a3fa5d540562dc8d3efea3f6ce09cbc84b613a572e809ce7f252e9500da46a3
+MD5sum: 3fcdb8dee8b6f809f7df6c785af13ce7
+SHA1: 4e40320bb42d22bc17bfc49efc2898330352816e
+SHA256: d490585e05f52bf1d2e48985c11b2f214d69ee36bf797800aaf9148713d4ced7
 Source: AI Tweak
 
 Package: nodejs22-ios-rootless
@@ -164,11 +163,10 @@ Description: Node.js 22.12.0 for iOS arm64 (side-by-side as node22)
  以 node22/npm22/npx22 安装，不与其他 Node 版本冲突。
  内含 npm 10.9.0.
 Priority: optional
-
 Filename: debs/nodejs22-ios-rootless_22.12.0-27_iphoneos-arm64.deb
 Size: 23861800
-MD5sum: 6904e08333d15121d36dcaa7d8eacdea
-SHA1: 8808c80d8cc9d350d64d36119cbe28616503a657
-SHA256: aecca7a8bfde6c958fc0ecb1c32ec084503ccdb181f80e76f31ca3db2d23656b
+MD5sum: 4f9fdf28271f2b06d45933be37bd1dce
+SHA1: 9a683fa64e71269e446445542154c0d6661f8f6d
+SHA256: 5629f4b31c5ef232564748092da8af93625e7661ea731dc01b65b2bdb8a66cec
 Source: AI Tweak
 
