@@ -65,6 +65,51 @@
           "text": "2026-12-20"
         }
       ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 1.9.3 · 2026-12-20\n- 下载 / 更新可暂停（保留断点）或停止（清理半成品），继续时断点续传\n- 更新前确认弹窗：当前版本、更新后版本、安装大小、引擎日期、更新来源\n- 版本卡新增引擎日期与安装大小（安装大小排第一）\n- 修复 dpkg 升级黄字 warning（deb 内目录属主统一 root:wheel）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 1.9.2 · 2026-12-20\n- 内置离线引擎更新到 3.7.4（安装 / 更新回退源）\n- 引擎信息与更新检查适配 3.7.4 Release，不再一直显示 3.7.3"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 1.9.0 – 1.9.1 · 2026-12-20\n- 安装 / 更新流程与引擎信息展示迭代"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 1.8 · 2026-12-19\n- 名称统一为「Agent2API 引擎管理」\n- 上架 AI Tweak 源：图标、截图、Sileo 详情\n- 面板与网关地址展示细化"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 1.6 · 2026-12-19\n- 引擎改为 App 子进程托管，移除独立 LaunchDaemon，根治内存压力下被系统杀掉（自动停机）\n- 看门狗自动拉起、防双开；停止标记与安装/卸载流程联动\n- UI 细化"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 1.5 及更早\n- 引擎安装 / 更新 / 卸载、引擎信息卡、面板与网关一键复制"
+        }
+      ]
     }
   ]
 }
