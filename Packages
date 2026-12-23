@@ -44,7 +44,7 @@ Source: AI Tweak
 
 Package: com.ikingrepo.magpie.app
 Name: Magpie 引擎管理
-Version: 1.1.1
+Version: 1.1.2
 Architecture: iphoneos-arm64
 Description: - Magpie 引擎的 iOS 图形管理外壳，不含引擎二进制
  - 引擎由 App 内「安装引擎」从官方渠道下载，自动移植适配
@@ -57,16 +57,16 @@ Section: Utilities
 Depends: firmware (>= 15.0), python3, nodejs22-ios-roothide | nodejs22-ios-rootless
 Icon: https://ikingrepo.github.io/AITweak/icons/magpie.png
 SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.ikingrepo.magpie.app.json
-Filename: debs/com.ikingrepo.magpie.app_1.1.1_iphoneos-arm64.deb
-Size: 302780
-MD5sum: 85f19296602a5c459051c1ab31d2afa9
-SHA1: 66c4e77d96716f61090464c54ca52a56ecfafdf1
-SHA256: 307d5bccf9025830d1902164b86682437f5d848147ab616d879ab4084223219b
+Filename: debs/com.ikingrepo.magpie.app_1.1.2_iphoneos-arm64.deb
+Size: 303392
+MD5sum: 1fd92f412fee729f1809041398d3240d
+SHA1: a49a6e99dee729a488ebdd8eb16056839d9f1021
+SHA256: 8c73351ac98bd8be4fa242cc5bec5076310316bfd6798d63c214a64ce3fe42c5
 Source: AI Tweak
 
 Package: com.ikingrepo.magpie.app
 Name: Magpie 引擎管理
-Version: 1.1.1
+Version: 1.1.2
 Architecture: iphoneos-arm64e
 Description: - Magpie 引擎的 iOS 图形管理外壳，不含引擎二进制
  - 引擎由 App 内「安装引擎」从官方渠道下载，自动移植适配
@@ -79,11 +79,11 @@ Section: Utilities
 Depends: firmware (>= 15.0), python3, nodejs22-ios-roothide | nodejs22-ios-rootless
 Icon: https://ikingrepo.github.io/AITweak/icons/magpie.png
 SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.ikingrepo.magpie.app.json
-Filename: debs/com.ikingrepo.magpie.app_1.1.1_iphoneos-arm64e.deb
-Size: 302780
-MD5sum: 016ba0afdc45dc7ecc1f5471831b5785
-SHA1: 2f6549858eb151e9ba9552f5eb4d8a490587e123
-SHA256: c695240945d17ec7343ad70dddc6e7efa270a3d039590f0ba7535dce7b7a6671
+Filename: debs/com.ikingrepo.magpie.app_1.1.2_iphoneos-arm64e.deb
+Size: 303388
+MD5sum: 926f185cfd425fe9443abe630cb2cdc3
+SHA1: 35048e1dd598835f8f874aee83611b9b779773df
+SHA256: 72525a225f876674354c839adca9307b97ad94622e6767949238ad30c24ddf49
 Source: AI Tweak
 
 Package: com.zz.filter
