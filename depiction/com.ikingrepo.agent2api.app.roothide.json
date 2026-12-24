@@ -1,0 +1,115 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.1",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 18,
+          "itemSize": "{196, 469}",
+          "screenshots": [
+            {
+              "url": "https://ikingrepo.github.io/AITweak/shots/agent2api-first.jpg",
+              "accessibilityText": "第一次打开"
+            },
+            {
+              "url": "https://ikingrepo.github.io/AITweak/shots/agent2api-installing.jpg",
+              "accessibilityText": "安装中"
+            },
+            {
+              "url": "https://ikingrepo.github.io/AITweak/shots/agent2api-running.jpg",
+              "accessibilityText": "安装好运行中"
+            },
+            {
+              "url": "https://ikingrepo.github.io/AITweak/shots/agent2api-updating.jpg",
+              "accessibilityText": "更新中"
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 把 **Agent2API** 网关引擎移植到 iPhone，无需电脑。\n\n#### 首次使用\n\n安装后打开 **Agent2API 引擎管理** → 点「安装」→ 等待引擎下载安装完成即可启动网关。安装包约 105 KB，引擎约 27.9 MB 在线下载。"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **一站式管理**：网关服务开关、引擎版本检查、在线安装 / 更新 / 卸载\n- **引擎信息**：版本卡显示安装大小、当前/最新版本与引擎日期\n- **更新确认**：更新前弹窗展示当前版本、更新后版本、安装大小、引擎日期与来源\n- **暂停 / 停止**：下载更新时可暂停保留断点，或停止清理半成品，下次继续更新断点续传\n- **App 内嵌面板**：点「打开面板」直接在 App 内进入 Agent2API 控制面板\n- **一键复制**：面板地址 `127.0.0.1:3065`、网关地址 `127.0.0.1:3065/v1`\n- **引擎托管**：引擎作为 App 后端子进程运行，意外退出自动拉起，长期稳定\n- **在线安装**：GitHub Release 下载，支持镜像加速、断点续传与 sha256 校验\n- **环境适配**：隐根 RootHide（arm64e，iOS 15+）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "信息"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "维护作者",
+          "text": "iKingRepo"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "上游作者",
+          "text": "aimod-cc / Agent2API"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "支持系统",
+          "text": "iOS 15.0+"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "最后更新",
+          "text": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 1.9.3 · 2026-12-20\n- 下载 / 更新可暂停（保留断点）或停止（清理半成品），继续时断点续传\n- 更新前确认弹窗：当前版本、更新后版本、安装大小、引擎日期、更新来源\n- 版本卡新增引擎日期与安装大小（安装大小排第一）\n- 修复 dpkg 升级黄字 warning（deb 内目录属主统一 root:wheel）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 1.9.2 · 2026-12-20\n- 内置离线引擎更新到 3.7.4（安装 / 更新回退源）\n- 引擎信息与更新检查适配 3.7.4 Release，不再一直显示 3.7.3"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 1.9.0 – 1.9.1 · 2026-12-20\n- 安装 / 更新流程与引擎信息展示迭代"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 1.8 · 2026-12-19\n- 名称统一为「Agent2API 引擎管理」\n- 上架 AI Tweak 源：图标、截图、Sileo 详情\n- 面板与网关地址展示细化"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 1.6 · 2026-12-19\n- 引擎改为 App 子进程托管，移除独立 LaunchDaemon，根治内存压力下被系统杀掉（自动停机）\n- 看门狗自动拉起、防双开；停止标记与安装/卸载流程联动\n- UI 细化"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 1.5 及更早\n- 引擎安装 / 更新 / 卸载、引擎信息卡、面板与网关一键复制"
+        }
+      ]
+    }
+  ]
+}

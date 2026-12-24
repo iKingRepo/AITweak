@@ -40,9 +40,9 @@ sh scripts/make-repo.sh
 
 ## 支持架构
 
-- `iphoneos-arm`（老 rootful）
-- `iphoneos-arm64`（rootless 无根）
-- `iphoneos-arm64e`（无根 arm64e / 隐根转换后）
+- `iphoneos-arm`（有根 rootful）
+- `iphoneos-arm64`（无根 rootless）
+- `iphoneos-arm64e`（隐根 RootHide / 无根 arm64e）
 
 隐根包需先用 RootHide Patcher 转换，成品命名形如 `*_iphoneos-arm64e.deb`。
 
