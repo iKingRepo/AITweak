@@ -1,0 +1,239 @@
+Package: com.ikingrepo.agent2api.app
+Name: Agent2API 引擎管理
+Version: 1.9.3
+Architecture: iphoneos-arm64
+Description: Agent2API 引擎管理（Magpie 式 App，不含引擎二进制）
+ - 头部状态 / 网关端口启停 / 引擎版本与在线安装页
+ - 打开面板、复制面板地址、复制网关地址
+ - 引擎由 App 在线下载 tar.gz 并本地安装（ldid 签名/替换/重启/失败回滚）
+ - 运行环境 iOS 15+ · rootless / RootHide
+Maintainer: iKingRepo
+Author: iKingRepo
+Section: Utilities
+Depends: firmware (>= 15.0), python3, nodejs22-ios-roothide | nodejs22-ios-rootless | nodejs22 | nodejs | node
+Icon: https://ikingrepo.github.io/AITweak/icons/agent2api.png
+SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.ikingrepo.agent2api.app.json
+Filename: debs/com.ikingrepo.agent2api.app_1.9.3_iphoneos-arm64.deb
+Size: 107584
+MD5sum: 85ddf337382853c966139336cb427fd0
+SHA1: 23fa6e093bf0f1905152051d820fc905828f40bf
+SHA256: 0c0568ea61a2a86f4e2c105f3d215339e9a964667996caa032582f6ec47e2962
+Source: AI Tweak
+
+Package: com.ikingrepo.agent2api.app
+Name: Agent2API 引擎管理
+Version: 1.9.3
+Architecture: iphoneos-arm64e
+Description: Agent2API 引擎管理（Magpie 式 App，不含引擎二进制）
+ - 头部状态 / 网关端口启停 / 引擎版本与在线安装页
+ - 打开面板、复制面板地址、复制网关地址
+ - 引擎由 App 在线下载 tar.gz 并本地安装（ldid 签名/替换/重启/失败回滚）
+ - 运行环境 iOS 15+ · rootless / RootHide
+Maintainer: iKingRepo
+Author: iKingRepo
+Section: Utilities
+Depends: firmware (>= 15.0), python3, nodejs22-ios-roothide | nodejs22-ios-rootless | nodejs22 | nodejs | node
+Icon: https://ikingrepo.github.io/AITweak/icons/agent2api.png
+SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.ikingrepo.agent2api.app.roothide.json
+Filename: debs/com.ikingrepo.agent2api.app_1.9.3_iphoneos-arm64e.deb
+Size: 107572
+MD5sum: 19f8bbb055749a7adfbc10d4002dd6ed
+SHA1: b6e11bc5ad837bc8fe14d71a69fbf63efe2630d1
+SHA256: 5ca31a5197ec518ed7b3a97cc04b35a20d6474e355025437cde47c5ad504fc0d
+Source: AI Tweak
+
+Package: com.ikingrepo.magpie.app
+Name: Magpie 引擎管理
+Version: 1.1.2
+Architecture: iphoneos-arm64
+Description: - Magpie 引擎的 iOS 图形管理外壳，不含引擎二进制
+ - 引擎由 App 内「安装引擎」从官方渠道下载，自动移植适配
+ - 上游作者　yetone · github.com/yetone/magpie · MIT
+ - 移植适配　iKingRepo
+ - 运行环境　iOS 15+ · RootLess RootHide
+Maintainer: iKingRepo
+Author: iKingRepo
+Section: Utilities
+Depends: firmware (>= 15.0), python3, nodejs22-ios-roothide | nodejs22-ios-rootless
+Icon: https://ikingrepo.github.io/AITweak/icons/magpie.png
+SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.ikingrepo.magpie.app.json
+Filename: debs/com.ikingrepo.magpie.app_1.1.2_iphoneos-arm64.deb
+Size: 303480
+MD5sum: da1e68cbf39c85e9af02e19b5b5b0aa8
+SHA1: 80d54d95ee96900e22225b64c004677e3928a50f
+SHA256: c619557b9f89470860b9f1cf5bbc632d8c4308ef36c308599ebbce3c6b1a46de
+Source: AI Tweak
+
+Package: com.ikingrepo.magpie.app
+Name: Magpie 引擎管理
+Version: 1.1.2
+Architecture: iphoneos-arm64e
+Description: - Magpie 引擎的 iOS 图形管理外壳，不含引擎二进制
+ - 引擎由 App 内「安装引擎」从官方渠道下载，自动移植适配
+ - 上游作者　yetone · github.com/yetone/magpie · MIT
+ - 移植适配　iKingRepo
+ - 运行环境　iOS 15+ · RootLess RootHide
+Maintainer: iKingRepo
+Author: iKingRepo
+Section: Utilities
+Depends: firmware (>= 15.0), python3, nodejs22-ios-roothide | nodejs22-ios-rootless
+Icon: https://ikingrepo.github.io/AITweak/icons/magpie.png
+SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.ikingrepo.magpie.app.roothide.json
+Filename: debs/com.ikingrepo.magpie.app_1.1.2_iphoneos-arm64e.deb
+Size: 303480
+MD5sum: 39e275c3e088a6ea675926bbbf372f69
+SHA1: 17094adea853c3ba123b1863c877125ba5feee91
+SHA256: a96707c42e94e7824638d91ce2044d69d8208e7f61ebc74a953e6dd562c44d97
+Source: AI Tweak
+
+Package: com.ikingrepo.musefloating
+Name: Muse 多账号隔离
+Version: 0.1.16
+Architecture: iphoneos-arm
+Description: Muse 多账号隔离 for Reynard Browser
+ - 每个账号独立 Gecko 上下文，Cookie / localStorage / 缓存互不串号
+ - 悬浮球侧栏、账号切换、备份与恢复、登录/额度状态
+ - 浏览器更新后账号迁移与 Gecko 补丁提醒
+ - 环境适配　有根 rootful（arm，iOS 14+）
+Maintainer: iKingRepo
+Author: iKingRepo
+Section: Tweaks
+Installed-Size: 2333
+Icon: https://ikingrepo.github.io/AITweak/icons/musefloating.png
+SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.ikingrepo.musefloating.rootful.json
+Filename: debs/com.ikingrepo.musefloating_0.1.16_iphoneos-arm.deb
+Size: 625548
+MD5sum: 95c4b5d32fb5ff97cbe36defc6768045
+SHA1: a897ac175d0bff3bba13e151002e9a1862a01801
+SHA256: 2077f0c04332d50feac674a2adcb3899ffd4c95c89640680e91ad078c4fa2e69
+Source: AI Tweak
+
+Package: com.ikingrepo.musefloating
+Name: Muse 多账号隔离
+Version: 0.1.16
+Architecture: iphoneos-arm64
+Description: Muse 多账号隔离 for Reynard Browser
+ - 每个账号独立 Gecko 上下文，Cookie / localStorage / 缓存互不串号
+ - 悬浮球侧栏、账号切换、备份与恢复、登录/额度状态
+ - 浏览器更新后账号迁移与 Gecko 补丁提醒
+ - 环境适配　无根 rootless（arm64，iOS 15+）
+Maintainer: iKingRepo
+Author: iKingRepo
+Section: Tweaks
+Installed-Size: 2333
+Icon: https://ikingrepo.github.io/AITweak/icons/musefloating.png
+SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.ikingrepo.musefloating.rootless.json
+Filename: debs/com.ikingrepo.musefloating_0.1.16_iphoneos-arm64.deb
+Size: 625320
+MD5sum: b2a8c971396c349782c100855fe7e9f0
+SHA1: a09fb044e3cfb6a3a7649a9913438c445d5a22ae
+SHA256: 33b99f0602ac7f6a283d81ea16ce1a9657dfd5ffe82eb810abb61c42267e7aea
+Source: AI Tweak
+
+Package: com.ikingrepo.musefloating
+Name: Muse 多账号隔离
+Version: 0.1.16
+Architecture: iphoneos-arm64e
+Description: Muse 多账号隔离 for Reynard Browser
+ - 每个账号独立 Gecko 上下文，Cookie / localStorage / 缓存互不串号
+ - 悬浮球侧栏、账号切换、备份与恢复、登录/额度状态
+ - 浏览器更新后账号迁移与 Gecko 补丁提醒
+ - 环境适配　隐根 RootHide（arm64e，iOS 15+）
+Maintainer: iKingRepo
+Author: iKingRepo
+Section: Tweaks
+Installed-Size: 2333
+Icon: https://ikingrepo.github.io/AITweak/icons/musefloating.png
+SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.ikingrepo.musefloating.roothide.json
+Filename: debs/com.ikingrepo.musefloating_0.1.16_iphoneos-arm64e.deb
+Size: 625304
+MD5sum: e54e75c687f72d025f750ee39c557c39
+SHA1: a8ae318185578a46d6c14349ca989f6b78275b96
+SHA256: 6d80539394f592c37bd9dceceb66dc44c1b27f69a7646776f78f8a8af1416b87
+Source: AI Tweak
+
+Package: com.zz.filter
+Name: ZZIOSieve
+Version: 10.1.1
+Architecture: iphoneos-arm64
+Description: 转转内悬浮筛机：自动遍历商品详情，按 iOS 系统版本号精准筛选。型号与容量均取自官方接口点选，支持版本范围（如 17.0~17.3.1），按官方筛选项分区遍历突破 900 条上限，并发可调、实时上屏、可暂停继续取消；结果含系统版本容量电池充电次数机况，支持打开复制收藏并同步官方收藏。
+Maintainer: iKing
+Author: iKing
+Section: Tweaks
+Icon: https://ikingrepo.github.io/AITweak/CydiaIcon.png
+SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.zz.filter.json
+Filename: debs/com.zz.filter_10.1.1_iphoneos-arm64.deb
+Size: 262448
+MD5sum: ef34fef48fc40f489c1bede0d39d2fa6
+SHA1: 5e0fe3cd2435c17a3490092c43dd6f38e69de5fd
+SHA256: e79883689c078b6168cdb1cb862fd516cd64f8746e5edb60cbfc3d6566676bfe
+Source: AI Tweak
+
+Package: com.zz.filter
+Name: ZZIOSieve
+Version: 10.1.1
+Architecture: iphoneos-arm64e
+Description: 转转内悬浮筛机：自动遍历商品详情，按 iOS 系统版本号精准筛选。型号与容量均取自官方接口点选，支持版本范围（如 17.0~17.3.1），按官方筛选项分区遍历突破 900 条上限，并发可调、实时上屏、可暂停继续取消；结果含系统版本容量电池充电次数机况，支持打开复制收藏并同步官方收藏。
+Maintainer: iKing
+Author: iKing
+Section: Tweaks
+Icon: https://ikingrepo.github.io/AITweak/CydiaIcon.png
+SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.zz.filter.json
+Filename: debs/com.zz.filter_10.1.1_iphoneos-arm64e.deb
+Size: 262140
+MD5sum: 03f028a1b956df02db0bfdbeb5e8577b
+SHA1: a77f873e8852ca465815b064f65dc29f36c3ea70
+SHA256: c3611b7b90be4b9afb90378d0845f1e5731d838d6a47cbd6e2d4f1b995fb707a
+Source: AI Tweak
+
+Package: nodejs22-ios-roothide
+Name: Node.js 22
+Version: 22.12.0-27
+Architecture: iphoneos-arm64
+Section: Development
+Maintainer: DaFei
+Depends: firmware (>= 14.0), ldid
+Provides: nodejs22-ios-rootless (= 22.12.0-27)
+Icon: https://ikingrepo.github.io/AITweak/icons/nodejs22-ios.jpg
+SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/nodejs22-ios.json
+Description: Node.js 22.12.0 for iOS arm64 (side-by-side as node22)
+ Node.js v22.12.0 runtime compiled for iOS arm64.
+ Installs as node22/npm22/npx22 to avoid conflicts with other Node versions.
+ Includes bundled npm 10.9.0 and pre-signed with iOS entitlements.
+ .
+ Node.js 22.12.0 iOS arm64 运行时。
+ 以 node22/npm22/npx22 安装，不与其他 Node 版本冲突。
+ 内含 npm 10.9.0.
+Priority: optional
+Filename: debs/nodejs22-ios-roothide_22.12.0-27_iphoneos-arm64.deb
+Size: 23861804
+MD5sum: 6741e1db67b238aa2a604ec98386896d
+SHA1: c635b35c975a7e762cf9d856ac3796825d12fca1
+SHA256: b35493b66bc713796af1c94c98779f01f84cc1a844074a89a9b0d349e213c0f8
+Source: AI Tweak
+
+Package: nodejs22-ios-roothide
+Name: Node.js 22
+Version: 22.12.0-27
+Architecture: iphoneos-arm64e
+Section: Development
+Maintainer: DaFei
+Depends: firmware (>= 14.0), ldid
+Icon: https://ikingrepo.github.io/AITweak/icons/nodejs22-ios.jpg
+SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/nodejs22-ios.json
+Description: Node.js 22.12.0 for iOS arm64 (side-by-side as node22)
+ Node.js v22.12.0 runtime compiled for iOS arm64.
+ Installs as node22/npm22/npx22 to avoid conflicts with other Node versions.
+ Includes bundled npm 10.9.0 and pre-signed with iOS entitlements.
+ .
+ Node.js 22.12.0 iOS arm64 运行时。
+ 以 node22/npm22/npx22 安装，不与其他 Node 版本冲突。
+ 内含 npm 10.9.0.
+Priority: optional
+Filename: debs/nodejs22-ios-roothide_22.12.0-27_iphoneos-arm64e.deb
+Size: 23862052
+MD5sum: c4c13a4b288e8473f1e32e86a824b8c5
+SHA1: 80a0e14f592ae8666edadbff95ad03feb1087a02
+SHA256: 29477cc0c8767b97ac7db0ac046cc741d861947c2aa1c5f5d2294a15feab0534
+Source: AI Tweak
+
