@@ -88,68 +88,68 @@ Source: AI Tweak
 
 Package: com.ikingrepo.musefloating
 Name: Muse 多账号隔离
-Version: 0.1.15
+Version: 0.1.16
 Architecture: iphoneos-arm
 Description: Muse 多账号隔离 for Reynard Browser
  - 每个账号独立 Gecko 上下文，Cookie / localStorage / 缓存互不串号
  - 悬浮球侧栏、账号切换、备份与恢复、登录/额度状态
  - 浏览器更新后账号迁移与 Gecko 补丁提醒
- - 环境适配　有根 rootful / 无根 rootless / 隐根 RootHide（iOS 14+）
+ - 环境适配　有根 rootful（arm，iOS 14+）
 Maintainer: iKingRepo
 Author: iKingRepo
 Section: Tweaks
-Installed-Size: 2332
+Installed-Size: 2333
 Icon: https://ikingrepo.github.io/AITweak/icons/musefloating.png
 SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.ikingrepo.musefloating.rootful.json
-Filename: debs/com.ikingrepo.musefloating_0.1.15_iphoneos-arm.deb
-Size: 625168
-MD5sum: 45ce5859d7ea522a97144ee4e18017a7
-SHA1: 2e83fd43049fa1827254c8b0a19c6e6a2cfa61b7
-SHA256: 6232887ebc76a2f8b52dfc57a57e302133525792aef891cd999498d633e67738
+Filename: debs/com.ikingrepo.musefloating_0.1.16_iphoneos-arm.deb
+Size: 625548
+MD5sum: 95c4b5d32fb5ff97cbe36defc6768045
+SHA1: a897ac175d0bff3bba13e151002e9a1862a01801
+SHA256: 2077f0c04332d50feac674a2adcb3899ffd4c95c89640680e91ad078c4fa2e69
 Source: AI Tweak
 
 Package: com.ikingrepo.musefloating
 Name: Muse 多账号隔离
-Version: 0.1.15
+Version: 0.1.16
 Architecture: iphoneos-arm64
 Description: Muse 多账号隔离 for Reynard Browser
  - 每个账号独立 Gecko 上下文，Cookie / localStorage / 缓存互不串号
  - 悬浮球侧栏、账号切换、备份与恢复、登录/额度状态
  - 浏览器更新后账号迁移与 Gecko 补丁提醒
- - 环境适配　有根 rootful / 无根 rootless / 隐根 RootHide（iOS 14+）
+ - 环境适配　无根 rootless（arm64，iOS 15+）
 Maintainer: iKingRepo
 Author: iKingRepo
 Section: Tweaks
-Installed-Size: 2332
+Installed-Size: 2333
 Icon: https://ikingrepo.github.io/AITweak/icons/musefloating.png
 SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.ikingrepo.musefloating.rootless.json
-Filename: debs/com.ikingrepo.musefloating_0.1.15_iphoneos-arm64.deb
-Size: 625152
-MD5sum: 2d2e0a43b44a703560df5c9256f0ed09
-SHA1: 33e62b34f7864693c81736395131fa5f5a1af59c
-SHA256: 3d5068f4dfc377749ad2e1edaa0435a56854a9263ad73dd791cfb7f2870b58ef
+Filename: debs/com.ikingrepo.musefloating_0.1.16_iphoneos-arm64.deb
+Size: 625320
+MD5sum: b2a8c971396c349782c100855fe7e9f0
+SHA1: a09fb044e3cfb6a3a7649a9913438c445d5a22ae
+SHA256: 33b99f0602ac7f6a283d81ea16ce1a9657dfd5ffe82eb810abb61c42267e7aea
 Source: AI Tweak
 
 Package: com.ikingrepo.musefloating
 Name: Muse 多账号隔离
-Version: 0.1.15
+Version: 0.1.16
 Architecture: iphoneos-arm64e
 Description: Muse 多账号隔离 for Reynard Browser
  - 每个账号独立 Gecko 上下文，Cookie / localStorage / 缓存互不串号
  - 悬浮球侧栏、账号切换、备份与恢复、登录/额度状态
  - 浏览器更新后账号迁移与 Gecko 补丁提醒
- - 环境适配　有根 rootful / 无根 rootless / 隐根 RootHide（iOS 14+）
+ - 环境适配　隐根 RootHide（arm64e，iOS 15+）
 Maintainer: iKingRepo
 Author: iKingRepo
 Section: Tweaks
-Installed-Size: 2332
+Installed-Size: 2333
 Icon: https://ikingrepo.github.io/AITweak/icons/musefloating.png
 SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.ikingrepo.musefloating.roothide.json
-Filename: debs/com.ikingrepo.musefloating_0.1.15_iphoneos-arm64e.deb
-Size: 625112
-MD5sum: 4147eb7a4769f84aa3b4132047ec1074
-SHA1: 7fb71119952cb65ef994885f3074a585034012cf
-SHA256: 063eb0f89e2254e610d9a429d5b4c6871ba2f3adeebab34d6d394737cff9604d
+Filename: debs/com.ikingrepo.musefloating_0.1.16_iphoneos-arm64e.deb
+Size: 625304
+MD5sum: e54e75c687f72d025f750ee39c557c39
+SHA1: a8ae318185578a46d6c14349ca989f6b78275b96
+SHA256: 6d80539394f592c37bd9dceceb66dc44c1b27f69a7646776f78f8a8af1416b87
 Source: AI Tweak
 
 Package: com.zz.filter
