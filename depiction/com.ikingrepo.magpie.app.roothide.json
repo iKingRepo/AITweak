@@ -1,0 +1,94 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.1",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 18,
+          "itemSize": "{196, 469}",
+          "screenshots": [
+            {
+              "url": "https://ikingrepo.github.io/AITweak/shots/magpie-first.jpg",
+              "accessibilityText": "第一次打开"
+            },
+            {
+              "url": "https://ikingrepo.github.io/AITweak/shots/magpie-installing.jpg",
+              "accessibilityText": "安装中"
+            },
+            {
+              "url": "https://ikingrepo.github.io/AITweak/shots/magpie-running.jpg",
+              "accessibilityText": "运行中"
+            },
+            {
+              "url": "https://ikingrepo.github.io/AITweak/shots/magpie-stopped.jpg",
+              "accessibilityText": "关闭运行"
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 把 macOS 版的 Magpie 引擎完整移植到 iOS，本包只含管理外壳，不含引擎二进制。\n\n#### 首次使用\n\n安装后打开 **Magpie 引擎管理** → 点「安装引擎」→ 等待引擎下载安装完成即可启动网关。安装包约 300 KB，引擎约 103.5 MB 在线下载（以当前渠道显示为准）。"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **完整管理外壳**：引擎启停、端口、备份恢复、渠道更新与供应商管理\n- **在线安装引擎**：按官方渠道 usemagpie.ai 下载安装，也支持已有的引擎实例\n- **三渠道更新**：尝鲜 / 每日 / 稳定随时切换，检查与更新引擎版本\n- **自动备份**：定时备份插件、供应商与配置，支持一键备份 / 恢复\n- **面板与密码**：一键打开 / 复制面板、复制网关与访问密码\n- **环境适配**：隐根 RootHide（arm64e，iOS 15+）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "信息"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "维护作者",
+          "text": "iKingRepo"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "上游作者",
+          "text": "yetone / Magpie"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "支持系统",
+          "text": "iOS 15.0+"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "最后更新",
+          "text": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 1.1.2 · 2026-12-24\n- 修复插件卸载失败：引擎执行 `bun remove` 时被当成脚本路径（`ERR_MODULE_NOT_FOUND .../plugins/remove`），旧版目录残留、重装仍是旧版\n- postinst 自动给 `bun-shim` 补 `remove|uninstall|rm` 分支（幂等，原文件自动备份），重装 deb 不会丢"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 1.1.1 · 2026-12-19\n- 新增插件 iOS 自动适配（每 5 秒巡检）：星驰 API 桥自动改用 bunshim 开 JIT，修复 Node 内置 fetch 的 WebAssembly OOM（桥 `/v1/models` 500）\n- RootHide 双视图：同时扫描 AppGroup 与 `/rootfs/private/var/...` 插件目录，补丁不再漏\n- 修复 GitHub 直装：不再先请求 api.github.com（匿名 403），直接走 codeload；带 dependencies 的插件自动拉依赖\n- deb 依赖补 `python3`、`nodejs22`，Sileo 安装自动拉起\n- 修复引擎版本行在 393pt 窄屏被截断"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 1.1.0 及更早\n- 插件页：导入（本地 / GitHub / npm）、启停、更新、卸载\n- 供应商与模型编辑、余额/用量统计、自动备份与恢复、三渠道引擎更新"
+        }
+      ]
+    }
+  ]
+}

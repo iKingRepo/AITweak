@@ -1,0 +1,96 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.1",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 18,
+          "itemSize": "{196, 469}",
+          "screenshots": [
+            {
+              "url": "https://ikingrepo.github.io/AITweak/shots/musefloating-accounts.jpg",
+              "accessibilityText": "侧栏"
+            },
+            {
+              "url": "https://ikingrepo.github.io/AITweak/shots/musefloating-settings.jpg",
+              "accessibilityText": "设置"
+            },
+            {
+              "url": "https://ikingrepo.github.io/AITweak/shots/musefloating-backup.jpg",
+              "accessibilityText": "恢复与设置"
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "为 **Reynard Browser** 提供 Muse 的多账号隔离"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "使用浏览器：**Reynard Browser** (Gecko)  \n浏览器仓库：[github.com/minh-ton/reynard-browser](https://github.com/minh-ton/reynard-browser)"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **独立 Gecko 上下文**：切号不串 Cookie，可同时保持多个账号登录\n- **悬浮球侧栏**：随时切换账号，查看登录、额度与备注\n- **备份与恢复**：导出账号和 Cookie，换机、重装后快速恢复\n- **浏览器更新迁移**：只补缺失账号，不覆盖现有数据\n- **补丁自检**：检测 geckoview.js 与 actors，缺补丁即时提醒重装\n- **环境适配**：无根 rootless（arm64，iOS 14+）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "信息"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "维护作者",
+          "text": "iKingRepo"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "支持系统",
+          "text": "iOS 14.0+"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "最后更新",
+          "text": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.1.15 · 2026-12-24\n- 新增浏览器更新后的账号迁移：只补缺失账号，不覆盖现有账号\n- 迁移时直接恢复账号和 Cookie，并自动刷新当前页面\n- 浏览器更新后检测 Gecko 补丁，缺失时提示重装 MuseFloating\n- 修复同容器版本变化时迁移快照可能被覆盖的问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.1.14 · 2026-12-24\n- 导出首击立即显示进度\n- 导入后立即刷新账号列表和侧栏\n- 版本号去掉后缀"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.1.13 · 2026-12-24\n- 适配 Reynard Browser 0.26\n- 修复悬浮球打开后闪退\n- 恢复多账号隔离补丁"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.1.12 及更早\n- 设置页点击反馈、备份与恢复、账号侧栏和登录状态探测"
+        }
+      ]
+    }
+  ]
+}

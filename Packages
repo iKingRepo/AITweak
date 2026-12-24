@@ -14,10 +14,10 @@ Depends: firmware (>= 15.0), python3, nodejs22-ios-roothide | nodejs22-ios-rootl
 Icon: https://ikingrepo.github.io/AITweak/icons/agent2api.png
 SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.ikingrepo.agent2api.app.json
 Filename: debs/com.ikingrepo.agent2api.app_1.9.3_iphoneos-arm64.deb
-Size: 107556
-MD5sum: 7f69fa9374bd9a779307f963474f3e64
-SHA1: 55ef6d3bc0c210cf689db4e1183274bac481429b
-SHA256: 9d66abe695877ba4c3fcfde30fb51f07dcd926df8cf5af46ef05e56abb6723b4
+Size: 107584
+MD5sum: 85ddf337382853c966139336cb427fd0
+SHA1: 23fa6e093bf0f1905152051d820fc905828f40bf
+SHA256: 0c0568ea61a2a86f4e2c105f3d215339e9a964667996caa032582f6ec47e2962
 Source: AI Tweak
 
 Package: com.ikingrepo.agent2api.app
@@ -34,12 +34,12 @@ Author: iKingRepo
 Section: Utilities
 Depends: firmware (>= 15.0), python3, nodejs22-ios-roothide | nodejs22-ios-rootless | nodejs22 | nodejs | node
 Icon: https://ikingrepo.github.io/AITweak/icons/agent2api.png
-SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.ikingrepo.agent2api.app.json
+SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.ikingrepo.agent2api.app.roothide.json
 Filename: debs/com.ikingrepo.agent2api.app_1.9.3_iphoneos-arm64e.deb
-Size: 107556
-MD5sum: ab789c39d3e1a22f85db20adbb45db0e
-SHA1: 6a2b75ab3bacb6848880586ff39b2145f9ef22b7
-SHA256: e199ba778c85a9de3739743706754904e3f62b13b55084ca8d4a0eff25068319
+Size: 107572
+MD5sum: 19f8bbb055749a7adfbc10d4002dd6ed
+SHA1: b6e11bc5ad837bc8fe14d71a69fbf63efe2630d1
+SHA256: 5ca31a5197ec518ed7b3a97cc04b35a20d6474e355025437cde47c5ad504fc0d
 Source: AI Tweak
 
 Package: com.ikingrepo.magpie.app
@@ -58,10 +58,10 @@ Depends: firmware (>= 15.0), python3, nodejs22-ios-roothide | nodejs22-ios-rootl
 Icon: https://ikingrepo.github.io/AITweak/icons/magpie.png
 SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.ikingrepo.magpie.app.json
 Filename: debs/com.ikingrepo.magpie.app_1.1.2_iphoneos-arm64.deb
-Size: 303392
-MD5sum: 1fd92f412fee729f1809041398d3240d
-SHA1: a49a6e99dee729a488ebdd8eb16056839d9f1021
-SHA256: 8c73351ac98bd8be4fa242cc5bec5076310316bfd6798d63c214a64ce3fe42c5
+Size: 303480
+MD5sum: da1e68cbf39c85e9af02e19b5b5b0aa8
+SHA1: 80d54d95ee96900e22225b64c004677e3928a50f
+SHA256: c619557b9f89470860b9f1cf5bbc632d8c4308ef36c308599ebbce3c6b1a46de
 Source: AI Tweak
 
 Package: com.ikingrepo.magpie.app
@@ -78,12 +78,78 @@ Author: iKingRepo
 Section: Utilities
 Depends: firmware (>= 15.0), python3, nodejs22-ios-roothide | nodejs22-ios-rootless
 Icon: https://ikingrepo.github.io/AITweak/icons/magpie.png
-SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.ikingrepo.magpie.app.json
+SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.ikingrepo.magpie.app.roothide.json
 Filename: debs/com.ikingrepo.magpie.app_1.1.2_iphoneos-arm64e.deb
-Size: 303388
-MD5sum: 926f185cfd425fe9443abe630cb2cdc3
-SHA1: 35048e1dd598835f8f874aee83611b9b779773df
-SHA256: 72525a225f876674354c839adca9307b97ad94622e6767949238ad30c24ddf49
+Size: 303480
+MD5sum: 39e275c3e088a6ea675926bbbf372f69
+SHA1: 17094adea853c3ba123b1863c877125ba5feee91
+SHA256: a96707c42e94e7824638d91ce2044d69d8208e7f61ebc74a953e6dd562c44d97
+Source: AI Tweak
+
+Package: com.ikingrepo.musefloating
+Name: Muse 多账号隔离
+Version: 0.1.15
+Architecture: iphoneos-arm
+Description: Muse 多账号隔离 for Reynard Browser
+ - 每个账号独立 Gecko 上下文，Cookie / localStorage / 缓存互不串号
+ - 悬浮球侧栏、账号切换、备份与恢复、登录/额度状态
+ - 浏览器更新后账号迁移与 Gecko 补丁提醒
+ - 环境适配　有根 rootful / 无根 rootless / 隐根 RootHide（iOS 14+）
+Maintainer: iKingRepo
+Author: iKingRepo
+Section: Tweaks
+Installed-Size: 2332
+Icon: https://ikingrepo.github.io/AITweak/icons/musefloating.png
+SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.ikingrepo.musefloating.rootful.json
+Filename: debs/com.ikingrepo.musefloating_0.1.15_iphoneos-arm.deb
+Size: 625168
+MD5sum: 45ce5859d7ea522a97144ee4e18017a7
+SHA1: 2e83fd43049fa1827254c8b0a19c6e6a2cfa61b7
+SHA256: 6232887ebc76a2f8b52dfc57a57e302133525792aef891cd999498d633e67738
+Source: AI Tweak
+
+Package: com.ikingrepo.musefloating
+Name: Muse 多账号隔离
+Version: 0.1.15
+Architecture: iphoneos-arm64
+Description: Muse 多账号隔离 for Reynard Browser
+ - 每个账号独立 Gecko 上下文，Cookie / localStorage / 缓存互不串号
+ - 悬浮球侧栏、账号切换、备份与恢复、登录/额度状态
+ - 浏览器更新后账号迁移与 Gecko 补丁提醒
+ - 环境适配　有根 rootful / 无根 rootless / 隐根 RootHide（iOS 14+）
+Maintainer: iKingRepo
+Author: iKingRepo
+Section: Tweaks
+Installed-Size: 2332
+Icon: https://ikingrepo.github.io/AITweak/icons/musefloating.png
+SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.ikingrepo.musefloating.rootless.json
+Filename: debs/com.ikingrepo.musefloating_0.1.15_iphoneos-arm64.deb
+Size: 625152
+MD5sum: 2d2e0a43b44a703560df5c9256f0ed09
+SHA1: 33e62b34f7864693c81736395131fa5f5a1af59c
+SHA256: 3d5068f4dfc377749ad2e1edaa0435a56854a9263ad73dd791cfb7f2870b58ef
+Source: AI Tweak
+
+Package: com.ikingrepo.musefloating
+Name: Muse 多账号隔离
+Version: 0.1.15
+Architecture: iphoneos-arm64e
+Description: Muse 多账号隔离 for Reynard Browser
+ - 每个账号独立 Gecko 上下文，Cookie / localStorage / 缓存互不串号
+ - 悬浮球侧栏、账号切换、备份与恢复、登录/额度状态
+ - 浏览器更新后账号迁移与 Gecko 补丁提醒
+ - 环境适配　有根 rootful / 无根 rootless / 隐根 RootHide（iOS 14+）
+Maintainer: iKingRepo
+Author: iKingRepo
+Section: Tweaks
+Installed-Size: 2332
+Icon: https://ikingrepo.github.io/AITweak/icons/musefloating.png
+SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.ikingrepo.musefloating.roothide.json
+Filename: debs/com.ikingrepo.musefloating_0.1.15_iphoneos-arm64e.deb
+Size: 625112
+MD5sum: 4147eb7a4769f84aa3b4132047ec1074
+SHA1: 7fb71119952cb65ef994885f3074a585034012cf
+SHA256: 063eb0f89e2254e610d9a429d5b4c6871ba2f3adeebab34d6d394737cff9604d
 Source: AI Tweak
 
 Package: com.zz.filter
