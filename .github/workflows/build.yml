@@ -5,6 +5,7 @@ on:
     branches: [ main, master ]
     paths:
       - 'debs/**'
+      - 'ghost/**'
       - 'scripts/**'
       - '.github/workflows/build.yml'
   workflow_dispatch:
@@ -41,4 +42,4 @@ jobs:
           publish_dir: ./
           publish_branch: gh-pages
           keep_files: true
-          exclude_assets: '.github,scripts,README.md,.gitignore'
+          exclude_assets: '.github,scripts,README.md,.gitignore,ghost'

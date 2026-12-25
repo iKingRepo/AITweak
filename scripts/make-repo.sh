@@ -46,7 +46,22 @@ for f in debs/*.deb; do
   echo "  + $NAME"
 done
 
-echo "[2/4] 写入 Packages (共 $COUNT 个) ..."
+# Ghost（幽灵）包：仅写入索引，不发布实体 deb，下载会 404。
+GHOST_COUNT=0
+for f in ghost/*.stanza; do
+  NAME=$(basename "$f")
+  [ "$NAME" = "*" ] && continue
+  [ -f "$f" ] || continue
+  PKG=$(basename "$f" .stanza)
+  cat "$f" >> Packages.tmp
+  printf 'Filename: debs/%s\n' "$PKG" >> Packages.tmp
+  printf 'Source: %s\n' "$ORIGIN" >> Packages.tmp
+  printf '\n' >> Packages.tmp
+  GHOST_COUNT=$((GHOST_COUNT+1))
+  echo "  ~ ghost $PKG"
+done
+
+echo "[2/4] 写入 Packages (共 $COUNT+$GHOST_COUNT 个) ..."
 mv Packages.tmp Packages
 
 echo "[3/4] 压缩 ..."

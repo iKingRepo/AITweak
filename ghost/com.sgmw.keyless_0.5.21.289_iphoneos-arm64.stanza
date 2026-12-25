@@ -1,0 +1,28 @@
+Package: com.sgmw.keyless
+Name: SGMW Keyless
+Depends: firmware (>= 15.0)
+Description: 五菱/宝骏无感车控 — 靠近即解锁、离车即上锁，全程不用掏手机。
+ .
+ SpringBoard 常驻自主运行，锁屏状态下同样生效。定位、蓝牙与车辆状态三端同源，无需打开 App 即可完成无感控制。
+ .
+ **核心能力**
+ .
+ - **无感控车** 蓝牙扫描 + RSSI 距离裁决 + E300 数字钥匙鉴权 + 自动/手动锁解一体
+ .
+ - **车况同步** HTTP / MQTT 双通道按需同步电量、续航、车门、胎压、空调
+ .
+ - **位置与围栏** 原生地理围栏 + 离车距离账本，地图页实时跟随与罗盘视角
+ .
+ - **锁屏卡片** 锁屏界面直接展示离车距离、围栏状态与车辆位置
+ .
+ - **快捷面板** 桌面 App 与悬浮快捷面板一键控车，支持长按呼出
+ .
+ - **配置与诊断** 围栏半径、外观档、卡片位置全量可调；内置调试导出与帧率实测
+ .
+ 外观支持 系统 / 深色 / 淡色 三档，首页地图卡与地图页可各自独立设置。
+Maintainer: iKingRepo
+Author: iKingRepo
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 0.5.21.289
+Installed-Size: 51384
