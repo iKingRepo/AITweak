@@ -44,77 +44,1204 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "#### 0.5.21.289 · 2026-11-26\n- 修复锁屏状态下 BLE pending 连接长期占用，导致「锁屏不解锁、亮屏才解锁」\n- 亮屏补做挂起连接探测，信号空窗后自动重武装并加入 60 秒冷却\n- 设置页「锁屏补偿 dB」改用兼容的月亮图标"
+          "markdown": "#### 0.5.21.17 · 2026-08-18\n- 无感距离缓存与电源状态显示"
         },
         {
           "class": "DepictionSeparatorView"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "#### 0.5.21.253 – 0.5.21.288 · 2026-10-15 – 10-19\n- 120Hz 流畅度专项：消除嵌套滚动、离屏阴影与常驻定时器等掉帧根因\n- 全站光晕与毛玻璃观感统一，深色/浅色双模自适应\n- 包体瘦身与二维码恢复"
+          "markdown": "#### 0.5.21.18 · 2026-08-18\n- 围栏提醒与 BLE 会话交互改进"
         },
         {
           "class": "DepictionSeparatorView"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "#### 0.5.21.240 · 2026-10-14\n- 修复地图卡截断与白闪\n- 首页滚动掉帧根治"
+          "markdown": "#### 0.5.21.19 · 2026-08-18\n- 紧凑无感界面与 BLE 弹窗"
         },
         {
           "class": "DepictionSeparatorView"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "#### 0.5.21.230 · 2026-10-12\n- 地图三修：不闪、圈内变黄、返回不停航向\n- 卡片高度平齐、日志真实条数"
+          "markdown": "#### 0.5.21.20 · 2026-08-18\n- 绑定卡片与实时 BLE 界面"
         },
         {
           "class": "DepictionSeparatorView"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "#### 0.5.21.220 · 2026-10-11\n- 首页明暗自适应（两套配色）\n- 卡片可点、距离同源、滑块防误触"
+          "markdown": "#### 0.5.21.21 · 2026-08-18\n- 系统横幅与反馈默认设置"
         },
         {
           "class": "DepictionSeparatorView"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "#### 0.5.21.210 – 0.5.21.225 · 2026-10-07 – 10-12\n- 回退无感页手势独占，修复滑杆到圈外不弹离开横幅，车昵称跟随官方 App\n- 修复重启后锁屏卡乱冒\n- 修复地图一直闪与滚动跳顶"
+          "markdown": "#### 0.5.21.25 · 2026-08-20\n- 横幅与控制中心细节优化"
         },
         {
           "class": "DepictionSeparatorView"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "#### 0.5.21.170 – 0.5.21.205 · 2026-09-25 – 10-04\n- 围栏活跃心跳、连接态复评与 RSSI 留痕\n- 锁屏解锁修复，背光判断改用 screenIsOn"
+          "markdown": "#### 0.5.21.26 · 2026-08-20\n- 控制中心白字、紧凑尺寸与 iOS 15 图标兜底"
         },
         {
           "class": "DepictionSeparatorView"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "#### 0.5.21.130 – 0.5.21.150 · 2026-09-11 – 09-21\n- 新增原生 MapKit 地图与动态围栏缩放\n- 出圈迟滞 30 米 + 陈旧样本过滤"
+          "markdown": "#### 0.5.21.27 · 2026-08-20\n- 控制中心圆角胶囊、续航行对齐与纵向节奏"
         },
         {
           "class": "DepictionSeparatorView"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "#### 0.5.21.110 – 0.5.21.120 · 2026-09-09 – 09-10\n- 无感鉴权冷启动单次认证\n- 移除运行期权限改写"
+          "markdown": "#### 0.5.21.28 · 2026-08-20\n- 2×2 布局定型、续航行基线对齐、胶囊与距离缩小"
         },
         {
           "class": "DepictionSeparatorView"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "#### 0.5.21.39 · 2026-08-23\n- 控制中心车门控制\n- 移除上电启动"
+          "markdown": "#### 0.5.21.29 · 2026-08-20\n- 电量/油量能量条、带归属的续航行与无感字体调整"
         },
         {
           "class": "DepictionSeparatorView"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "#### 0.5.21.7 及更早 · 2026-08\n- 无感控车核心：蓝牙扫描 + RSSI 距离裁决 + E300 数字钥匙鉴权 + 自动锁解"
+          "markdown": "#### 0.5.21.30 · 2026-08-20\n- 无图标自适应续航行、胶囊上移、2×2 间距调整"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.31 · 2026-08-20\n- 电量/油量能量条上移至指标行上方"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.39 · 2026-08-23\n- 控制中心车门控制，移除上电启动"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.102 · 2026-09-08\n- 距离优先的围栏裁决（最新 SB 几何立即暂停/恢复；原生边沿改为提醒+一次性收敛）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.103 · 2026-09-08\n- MQTT 状态持久化到 vehicle.plist；评估决策改 debug-only；BLE 传输显示只展示真实断开"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.104 · 2026-09-09\n- 事件流日志 UI（时间线行、语义 SF 图标、按天分组）+ 车辆状态分组（灯光/座椅/哨兵/12V/SOC/续航/油量阈值、充电 kW+SOC 补全、胎压事件）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.105 · 2026-09-09\n- 事件流紧凑行 v3（时间放语义标签右列、24pt 气泡、caption 字号、去展开箭头、按 mapCategory5 分类标签）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.106 · 2026-09-09\n- 事件流行 v3.1 打磨（32pt 气泡与标题+副标题齐平、副标题 10.5pt、日期居中、行距 8→11、右列垂直居中、高压事件标签）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.107 · 2026-09-09\n- 事件流行修复（28pt 气泡、右列顶对齐、阈值/状态详情去重复字段前缀、相邻重复项折叠）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.108 · 2026-09-09\n- 事件流行 v3.3（两行内联结构、气泡 28pt 垂直居中、行距 11→17、进/出围栏独立图标 + iOS 15 兜底）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.109 · 2026-09-09\n- 普通事件流显示围栏进出（解除隐藏、fence 标签、xN 展开最近 5 次、过滤后截断）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.110 · 2026-09-09\n- 事件流行自适应对齐 + 通用 xN 时间展开 + 普通事件流提取围栏距离"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.111 · 2026-09-09\n- 恢复 .108 两行内联行布局；原生围栏区域人性化兜底「已在围栏内 · 正在查找本车」；高压变化事件简化"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.112 · 2026-09-09\n- 两行副标题补全（MQTT/BLE/手动同步）；门窗锁状态人性化汇总；首页状态门窗图标对齐"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.113 · 2026-09-09\n- 运行期定位获取与私有授权改写解耦，消除 SpringBoard/FrontBoard 退后台触发"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.114 · 2026-09-09\n- 定位授权初始化时一次性自愈，运行期零改写，恢复定位更新且不退后台"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.115 · 2026-09-10\n- 异步授权到达时一次性定位自愈，运行期零权限改写"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.116 · 2026-09-10\n- 移除过早的定位门禁，允许 SpringBoard 直接定位采样"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.117 · 2026-09-10\n- kCLErrorDenied 与手动刷新时按需定位自愈"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.118 · 2026-09-10\n- 截断 didFail 循环并启用后台定位更新"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.120 · 2026-09-10\n- 强制锁定单次冷启动授权（status=3），运行期零改写"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.121 · 2026-09-10\n- 定位改为 Worker 3 分钟流 + 纯数学围栏"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.122 · 2026-09-10\n- 实现冷启动自动授权一次"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.123 · 2026-09-10\n- 恢复 SpringBoard 定位显示备注"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.124 · 2026-09-10\n- 恢复 0.5.21.112 已验证的 SpringBoard 定位与围栏基线"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.125 · 2026-09-11\n- SB 授权串行执行 + 10 秒限流"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.126 · 2026-09-11\n- 修正授权状态参数为 kAuthAlways=3"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.127 · 2026-09-11\n- 围栏即时收敛（无超时）、出圈扫描锁存、零 TCC FrontBoard 安全"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.128 · 2026-09-11\n- 修复 SB 授权初始化顺序，启用新系统定位缓存距离更新，100% 零 TCC"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.129 · 2026-09-11\n- 采用系统派发的新鲜定位，移除 5 秒样本丢弃并解除 UI 距离阻塞"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.130 · 2026-09-11\n- 新增原生 MapKit 无感地图（无感入口下方），动态围栏缩放"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.131 · 2026-09-11\n- 打通开源 SB delegate 数据流，地图零权限解耦"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.132 · 2026-09-11\n- Always 定位授权 + 启动/重置通知提示 + 前台实时 GPS 更新"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.133 · 2026-09-11\n- WGS84→GCJ02 坐标转换、修复桌面 App 地图空白、消除 code=1 锁死"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.134 · 2026-09-12\n- 静默后台App定位取点管道 + WGS84物理测距与全账本原子同步"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.135 · 2026-09-12\n- 前台地图定位交接与原生围栏回退"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.136 · 2026-09-15\n- 锁屏卡与locationd观察器全量移植，彻底解耦前台地图依赖"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.137 · 2026-09-15\n- 观察点驱动围栏裁决闭环 + 锁屏卡避让上移与视觉精修 + 地图拉杆底部悬浮"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.138 · 2026-09-15\n- 统一账本单一数据源 + 围栏账本最高优先级 + 卡片外观三档(自动/淡色/深色) + 地图前台流退役"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.139 · 2026-09-15\n- 卡片视觉重设计——五档两字名(关闭/隐藏/简约/灵动/无界) + 灵动视窗卡与无界沉浸卡 + 状态词变色 + 定位按钮根治 + 围栏圈动态变色"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.140 · 2026-09-15\n- 围栏抖动根治(坏点护栏120m/60s+迟滞带15m) + 围栏圈颜色秒级变化 + 六项卡片视觉修复"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.141 · 2026-09-16\n- 卡片垂直位置微调(-40~+60pt/步长0.1/弹窗输入) + 地图独立日夜切换 + 导航光锥加深与双指旋转实时死咬爱车 + 胶囊与显示全新排序与卡片视觉精修"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.142 · 2026-09-16\n- 官方标准相机俯仰(根治放缩缩小) + 拔除生硬直线(无缝街道折线) + 内置高德Web免配通道 + 锁屏卡冷启动锁回调1秒"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.143 · 2026-09-16\n- 官方标准重构——彻底根治3D缩小与缩到最小 + 官方相机平移 + 导航发光路线秒出"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.144 · 2026-09-17\n- 落地10公里官方原生俯冲100米 + 前台满血连续定位流 + 亮屏秒级围栏裁决闭环"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.148 · 2026-09-20\n- 蓝牙死锁修复 + 手机坐标单源化 + 静止不再掉距离"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.149 · 2026-09-20\n- X系列 SpringBoard跨进程死锁根治 + Y系列 静止不掉距离诊断"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.150 · 2026-09-21\n- 出圈迟滞30米 + 陈旧样本过滤 + 坐标系标记 + 拔除native死分支"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.151 · 2026-09-21\n- 根治跳变(双层物理速度闸门) + 彻底拔除380行Native围栏注入"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.152 · 2026-09-21\n- 终极收敛至单源真理引擎 + 消除四大矛盾与分裂"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.153 · 2026-09-21\n- 双样本确认算法重写 + 精度门禁全链路收紧"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.154 · 2026-09-21\n- 锁屏卡宿主就绪门禁（根除启动窗口死循环）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.155 · 2026-09-21\n- 绑定入口解除先有鸡先有蛋死锁（未绑定同样可达）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.156 · 2026-09-22\n- 断开 manualSession 粘滞源头 + 绑定弹窗/主页文案与颜色定稿"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.157 · 2026-09-22\n- 后台定位三档化 + 僵尸点/合成对象治理（根治「必须开地图」与「圈外固定在家」）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.158 · 2026-09-22\n- 启动锁屏就绪门禁 + 卡片刷新留痕 + 观察器三闸 + 中可信距离重算"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.159 · 2026-09-23\n- 数据写入质量闸 + 卡片秒出 + 真精点接入 + RootHide 通用化"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.161 · 2026-09-23\n- Observer 宿主守卫——根治 RootHide 下扩散注入导致的距离飘移"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.162 · 2026-09-23\n- 账本挑选取值加 rank 闸（拆定时炸弹）+ 日志头部自动附设备信息"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.163 · 2026-09-23\n- 清理定位链路两处残渣（display-cache 孤儿键 + 陈旧镜像源）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.164 · 2026-09-23\n- 定位链路审计修复（近车闸复活 + 停滞检测 + 真实定位时刻 + 脱敏器修误伤）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.165 · 2026-09-24\n- 修正僵尸定位判据（修 164 引入的误判）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.167 · 2026-09-24\n- 定位三处修复（B1/B2/B3）+ 车窗模块图标与排版（C1/A1/A2）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.168 · 2026-09-24\n- 进出圈判定统一（G组）+ 展示陈旧过滤（A组）+ 卡片启动提速（B组）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.169 · 2026-09-25\n- GPS 新鲜度判据回归单一维度（删除停滞否决）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.170 · 2026-09-25\n- 围栏活跃心跳(C1) + 连接态复评(B1) + RSSI留痕(A1)"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.171 · 2026-09-26\n- 月账读取 optional 处理修正（settled Bool/Int 分支 + 去强解包）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.172 · 2026-09-26\n- 状态页 1:1 完整迁移测试 UI 原版（恢复 TimeCapsule/10宫格能耗大盘/月度柱图/日夜切换/修复刷新）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.173 · 2026-09-26\n- 状态页彻底清空假数据（接通昨日/今日真实车况、真值相伴天数、近7天动态明细、恢复TopNav日夜切换按钮与强控调色板、双拍刷新）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.174 · 2026-09-26\n- 状态页彻底接口化（剔除全部硬编码假数据，百公里油耗/耗电/昨日里程/车况全部只读接口，未结算显示破折号）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.177 · 2026-09-27\n- P0 常驻长持连接正式转正（官方托管模式：连接超时不 cancel，pending 控制器长持；两机 176 实验双验证）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.178 · 2026-09-28\n- 单源信号裁决 + 误锁自愈（鉴权后扫描广播不再喂裁决防双流横跳；自动锁后12s内直连信号回圈自动重武装解锁边沿）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.179 · 2026-09-28\n- 控制器级单源闸 + 锁屏补偿阈值（D1：鉴权旗+10s宽限闭闸，根治P0会话中state抖动放幽灵双流；C1：锁屏+已鉴权+围栏内解锁线放宽≤5dB，连续2样本+爬升双守卫，bleLockscreenCompensationDB可调0=关）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.180 · 2026-09-29\n- E300 终态门禁按 .101 先例归一化 A1 清账增量"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.181 · 2026-09-29\n- 边沿生命周期修复(A1状态机+A2鉴权重武装) + C1锁屏补偿去定位化(A3) + 驻留自愈v2(A4)"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.182 · 2026-09-29\n- E300 冻结门禁按 .180 先例归一化 A1/A2 增量（error 分支 triage 化 + 边沿后置消费）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.184 · 2026-09-30\n- 锁屏唤醒优化（A1 观测 + A2 扫描保活）+ 驻留振荡修复（E1 补守卫 + E2 缩窗口）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.185 · 2026-09-30\n- 昨日里程修复（A1-A3 独立接口）+ A2 保活补观测（B1）+ 解锁决定拍补日志（C1）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.186 · 2026-09-30\n- 昨日里程防回冲（A1）+ 私有方法声明（A2）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.187 · 2026-10-01\n- 昨日里程死锁修复（E1-E3）+ 连接信号门槛（A1-A8）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.188 · 2026-10-01\n- 连接信号门槛修正（A10 默认关+P2让位）+ 连接中RSSI观测（P1）+ 连接后保持扫描（P2）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.189 · 2026-10-01\n- 扫描期发现即显示（C1-C7）—— 身份门通过立即上报 + 蓝牙行阈值提示 + 信号行真实瞬时值"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.190 · 2026-10-01\n- 发现即显示铺开六面 + 信号行单值化（A1-D1）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.193 · 2026-10-01\n- A1/A2 盲连入口全封——阈值开启后不再绕过信号门"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.194 · 2026-10-02\n- A1/A2 门槛开关即时生效 + 关闭期在途pending撤回"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.195 · 2026-10-02\n- A1/B1/B2/C1 附着路径守阈值+锁屏解锁修复"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.196 · 2026-10-02\n- 方案① 信号不更新就作废"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.199 · 2026-10-03\n- A1误上锁迟滞+A3首注卡屏+A4信号过期门+A5A7探测提速+A6日志修复"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.202 · 2026-10-03\n- A1 修notify token值捕获bug(块参真token+st失败不动ivar) + A2 决策背光探针 + A3 直调三选择器兜底"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.203 · 2026-10-03\n- A2 亮屏/黑屏解锁严格互斥双开关(单键反相真源) + A4 即时命令桥(修关了没反应) + A5 SB收命令即时重评"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.205 · 2026-10-04\n- A1 修双dBm(信号行主路径值已带后缀) + B1 背光直调改 screenIsOn 删9组合(开源三源实锤)"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.207 · 2026-10-06\n- A1 新增围栏策略投影唯一真相源 SGMWFenceProjection.h + A2 账本写入单点施加策略(修 display-cache 漏施加致锁屏卡/地图页关开关仍显围栏) + A3 锁屏卡消费投影(文字第三态「不限制」/ 雷达圈可关) + A4 地图页消费投影(不限制时移除围栏圈) + B1 刷新原因补 negack_reconcile / cc_ble_ack_reconcile 两 trigger(纯观测) + D2 新增 verify_fence_projection 门禁(策略施加点唯一性)"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.208 · 2026-10-06\n- R1: 修复围栏半径滑杆跨边界不弹进出围栏横幅（断链接回）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.209 · 2026-10-07\n- 修围栏半径滑杆只认松手提交 + 无感页手势独占 + 死代码清剿（D1-D6/W1-W3/O1-O2）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.210 · 2026-10-07\n- 回退无感页手势独占 + 修拖滑杆到圈外不弹离开横幅 + 车昵称跟随官方 App"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.211 · 2026-10-07\n- 锁屏卡片移除「关闭」档 —— 卡片与流水线永久保持运行"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.212 · 2026-10-07\n- 修拖滑杆出圈不弹离开横幅 —— SB 自行确认扫描已停，汇入正常出圈同一出口"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.213 · 2026-10-07\n- 修拖滑杆没反应/延迟 —— 求值顺序归位 + 直投 SB 命令 + 圈外兜底心跳"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.214 · 2026-10-07\n- 修拖滑杆出圈不弹 —— 账本重算门闸补「围栏半径变更」维度"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.215 · 2026-10-07\n- 修重启后锁屏卡乱冒 —— 原子写加空盘防护 + 卡片配置兜底"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.216 · 2026-10-08\n- 修「总开关已关闭/本车全—/卡片隐身」—— 属主错位自愈（根治 + root 守护 + 读数地雷）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.217 · 2026-10-08\n- 修「开了黑屏解锁却要亮屏才解锁」—— 灭屏守护心跳（解绑围栏）+ 翻转留痕"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.218 · 2026-10-11\n- 二期：首页摘要卡组 —— 快捷控车/无感/凭据/状态/日志/锁屏卡片"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.220 · 2026-10-11\n- 首页修正 —— 明暗自适应(两套配色)/卡片可点/距离同源/滑块不误触"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.221 · 2026-10-11\n- 首页地图改真图 + 点击热区 + 日志可见性 + 淡色去描边"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.222 · 2026-10-11\n- 首页六条返工 —— 地图真渲染/无感开关徽标/卡片对齐/日志倒序/卡片页对齐子页/两字标题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.223 · 2026-10-11\n- 修地图不出图(traitCollection 缺 displayScale) + 开关关闭态隐形 + 两列网格错位 + 首页八条微调"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.224 · 2026-10-12\n- 地图悬浮/车图同源/扫描光锥箭头/秒更新 + 两列 masonry 根治间隙 + 文案与配色统一"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.225 · 2026-10-12\n- 修地图一直闪+滚动跳顶(去 .id 重建) + 车图归位 + 扫描缩放 + 无感开关下移"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.226 · 2026-10-12\n- 删掉重复的车图（快照里已画在车辆坐标上，ZStack 浮层是多余的）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.227 · 2026-10-12\n- 地图严格对齐锁屏卡(38pt 光锥/航向联动/箭头16pt/车图不变形) + 秒更新 + 底色统一 + 内容修正"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.228 · 2026-10-12\n- 修「完全不秒更新」根因(通知挂错中心) + 启动航向(转手机扫描跟随) + 昨日里程只读诊断"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.229 · 2026-10-12\n- 秒级实时性 4 根因 + 地图对齐锁屏卡 5 处 + 进子页震动 + 昨日里程根治"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.230 · 2026-10-12\n- 地图三修(不闪/圈内变黄/返回不停航向) + 卡高平齐 + 日志真实条数 + 昨日里程清过期备份"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.231 · 2026-10-12\n- 地图车辆坐标改账本优先(治偏移几百米) + 顶部卡观感全对齐 + 去掉调试残留 + 文案"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.232 · 2026-10-13\n- 首页地图卡改「灵动同构」(卡底地址条) + 距车辆/围栏胶囊右移"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.233 · 2026-10-13\n- 顶部卡去地址 + 围栏未生效不显围栏 + 围栏全端统一(随无感关) + 地图卡卡面跟卡片外观"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.234 · 2026-10-13\n- 顶部卡去离车距离 + 定位流提级三端共用(打开App即弹授权) + 锁屏卡跟系统深浅 + 外观文案统一"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.235 · 2026-10-13\n- 地图卡首装兜底出图 + 锁屏卡系统档跟全局外观 + 首页地图卡不受卡片控制 + 外观排序统一"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.236 · 2026-10-13\n- 子页模块容器 / 弹层 / 按钮 统一到首页观感"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.237 · 2026-10-13\n- App 内全局「描边悬浮玻璃」皮肤（20 处 UI 统一）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.238 · 2026-10-13\n- 地图切外观提速 + 黑晕收敛 + 日志页(含子页)玻璃化"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.239 · 2026-10-13\n- 首页帧率根治(30Hz订阅) + 去掉地图水印 + 首帧不再闪"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.240 · 2026-10-14\n- 修复 .239 的地图卡截断与白闪 + 首页滚动掉帧根治"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.241 · 2026-10-14\n- 去掉全部光晕 + 装包不再注销 + 窗口底色自适应 + 再榨滚动性能"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.242 · 2026-10-14\n- 卡片悬浮阴影加回 + 日志底统一 + 地图快照落盘缓存 + 启动屏根治白闪"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.243 · 2026-10-14\n- 修缓存图尺度导致整页撑爆 + 日志/子页背景全站统一（明暗两档）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.244 · 2026-10-14\n- ProMotion 官方开关 + 周期任务降频 + 首页懒加载 + 卡片面唯一化 + 日志容器统一"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.245 · 2026-10-14\n- 34 帧根因根治（陀螺仪自适应）+ 地图卡走卡片面 + 调试页背景 + 全仓定时器去 .common"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.246 · 2026-10-14\n- 修 .245 陀螺仪时间门控漏洞 + 实测帧率监视器 + 调试页对齐全站"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.251 · 2026-10-15\n- 首页地图卡改「实时 MKMapView」+ 坐标精度保 1 米（按老大要求）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.252 · 2026-10-15\n- 根治「所有页面每秒重算 10 次」—— store 高频发布链时间门控"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.253 · 2026-10-15\n- A~G 七组一次性交付（旋转自适应120Hz / 围栏三件 / 圆键复原 / 插件介绍 / 玻璃减负 / store等值保护）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.254 · 2026-10-15\n- H+I+J 三组（首页卡顿双热点根治 / 围栏线宽单位统一 / 插件详情分段）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.255 · 2026-10-16\n- A+B+C+D 四组（围栏坐标系 / 光锥航向 / 30Hz真凶+帧率落盘 / 详情页排版）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.257 · 2026-10-16\n- A+B 两组（首页 jank 三闸门 / 撤销进程级飞行守卫）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.258 · 2026-10-16\n- 根除首页 34Hz 掉帧主链（修订号与账本发布双 1.5 秒硬门控 + 地图页懒加载）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.259 · 2026-10-16\n- 拔除首页 7 处手势冲突与嵌套滚动，小地图图层隔离（彻底释放 120Hz 满血滑动，同时完整保留走路 1 米跟随与光锥实时旋转）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.260 · 2026-10-16\n- 纯 UI 层重构 —— 消除嵌套 LazyVStack 布局死锁，子页面闭包懒加载（1:1 完整保留边框悬浮感与玻璃质感）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.261 · 2026-10-16\n- 消灭复合图层离屏渲染 —— 解除系统 30Hz 锁定，释放满血 120Hz（1:1 完整保留边框悬浮感与玻璃质感）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.262 · 2026-10-17\n- 地图角度与坐标纠偏，按钮黑灰底彻底拔除统一通透质感，全量加回淡雅高级微光悬浮光晕（稳跑 120Hz）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.263 · 2026-10-17\n- 地图角度彻底还原前两版正确逻辑消除90度偏差，光晕全面升级为清晰精细的立体微光悬浮方案（稳跑 120Hz）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.264 · 2026-10-17\n- 全站卡片胶囊升级精细立体微光，子页面沉浸式毛玻璃胶囊顶栏与边缘返回，首页卡片拔除垂直位置，首页日志恢复可拖动滚动，地图角度100%还原261正确坐标（稳跑 120Hz）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.265 · 2026-10-17\n- 光晕改深色亮色发光双模（根治纯黑底吃黑影导致胶囊无感），首页日志滑动浮出细进度条加智能渐变遮罩，子页导航透明底悬浮圆键去标题，调试导出全异步消除卡顿（稳跑 120Hz）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.266 · 2026-10-17\n- 光晕全面恢复 0.5.21.240 精细版（自身色 0.20/r5/y2，卡片回到 0.09/r6/y2），首页日志只留滑动进度条移除渐变遮罩，子页导航直配真实 bar 实例真正透明并隐藏标题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.267 · 2026-10-17\n- 修复卡片阴影被 background 裁剪导致光晕消失的结构性错误，全站边框细化，子页导航真正隐藏系统栏并自绘悬浮圆键，首页日志修正滚动偏移测量"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.268 · 2026-10-17\n- 光晕可见性根治 —— 毛玻璃底加回 + ScrollView 裁剪修复"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.269 · 2026-10-18\n- 车格光晕修复 + 掉帧修复 + 地图页导航栏真透明"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.270 · 2026-10-18\n- 导航栏全部回退 .240 + 8 个车格光晕终修正"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.271 · 2026-10-18\n- 子页导航栏恢复毛玻璃悬浮美化 + 根治「时有时无」"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.272 · 2026-10-18\n- 导航回退 .267 原版 + 全站光晕补齐"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.273 · 2026-10-18\n- 用同心描边替代 shadow —— 恢复 120Hz 且保留光晕"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.274 · 2026-10-18\n- 以 .268 为基线把所有光晕彻底去掉"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.276 · 2026-10-18\n- 光晕统一为「返回键那一束」（真 shadow，废弃 .275 多层填充）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.277 · 2026-10-18\n- 光晕只留返回键蓝光 + 卡片悬浮（其余全去）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.278 · 2026-10-18\n- 卡片悬浮改挂几何体（根治掉帧）+ 胶囊按钮配色加深"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.279 · 2026-10-18\n- 卡片光晕改为四边均匀的边缘光晕（y 2→0）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.280 · 2026-10-18\n- 胶囊/车格/按钮加入返回键同款边缘光晕 + 卡片光晕调淡"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.282 · 2026-10-19\n- 光晕改到边框外面 —— 不透明底挡住 shadow 内渗"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.283 · 2026-10-19\n- 撤销小元件光晕（只留卡片+返回键）+ 半透明填充统一 0.28"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.284 · 2026-10-19\n- 深色模式卡片光晕加深（alpha 0.15->0.25 / radius 8->10）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.289 · 2026-11-26\n- 修复锁屏 pending 死锁与信号重获"
         }
       ]
     }
