@@ -7,12 +7,35 @@
       "tabname": "详情",
       "views": [
         {
-          "class": "DepictionMarkdownView",
-          "markdown": "#### 五菱/宝骏无感车控 — 靠近即解锁、离车即上锁，全程不用掏手机。\n\nSpringBoard 常驻自主运行，锁屏状态下同样生效。定位、蓝牙与车辆状态三端同源，无需打开 App 即可完成无感控制。"
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 18,
+          "itemSize": "{152, 590}",
+          "screenshots": [
+            {
+              "url": "https://ikingrepo.github.io/AITweak/shots/sgmw-keyless-home.jpg",
+              "accessibilityText": "主页概览"
+            },
+            {
+              "url": "https://ikingrepo.github.io/AITweak/shots/sgmw-keyless-keyless.jpg",
+              "accessibilityText": "无感设置"
+            },
+            {
+              "url": "https://ikingrepo.github.io/AITweak/shots/sgmw-keyless-log.jpg",
+              "accessibilityText": "日志页"
+            }
+          ]
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- **无感控车**：蓝牙扫描 + RSSI 距离裁决 + E300 数字钥匙鉴权 + 自动/手动锁解一体\n- **车况同步**：HTTP / MQTT 双通道按需同步电量、续航、车门、胎压、空调\n- **位置与围栏**：原生地理围栏 + 离车距离账本，地图页实时跟随与罗盘视角\n- **锁屏卡片**：锁屏界面直接展示离车距离、围栏状态与车辆位置\n- **快捷面板**：桌面 App 与悬浮快捷面板一键控车，支持长按呼出\n- **配置与诊断**：围栏半径、外观档、卡片位置全量可调；内置调试导出与帧率实测"
+          "markdown": "#### 五菱/宝骏无感车控 — 靠近即解锁、离车即上锁，全程不用掏手机。\n\nSpringBoard 常驻自主运行，锁屏状态下同样生效。定位、蓝牙与车辆状态三端同源，无需打开 App 即可完成无感控制。\n\nDopamine 无根（rootless）越狱包，需已安装 CCSupport 与 PreferenceLoader。"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **无感控车**：蓝牙扫描 + RSSI 距离裁决 + E300 数字钥匙鉴权 + 自动/手动锁解一体\n- **车况同步**：HTTP / MQTT 双通道按需同步电量、续航、车门、胎压、空调\n- **位置与围栏**：原生地理围栏 + 离车距离账本，地图页实时跟随与罗盘视角\n- **锁屏卡片**：锁屏界面直接展示离车距离、围栏状态与车辆位置\n- **快捷面板**：桌面 App 与悬浮快捷面板一键控车，支持长按呼出\n- **锁屏补偿 dB**：锁屏 + 已鉴权 + 围栏内可放宽解锁阈值，连续样本与爬升守卫可调\n- **配置与诊断**：围栏半径、外观档、卡片位置全量可调；内置调试导出与帧率实测\n- **日志**：事件流按天分组，支持状态 / 系统 / 蓝牙 / 错误筛选与完整调试导出"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 首次使用\n\n安装后打开「设置 → SGMW Keyless」→ 绑定车辆 → 开启「无感」开关，并按提示授予定位与通知权限。也可在桌面 App 中查看车况、地图与日志。"
         },
         {
           "class": "DepictionSeparatorView"
@@ -30,6 +53,16 @@
           "class": "DepictionTableTextView",
           "title": "支持系统",
           "text": "iOS 15.0+"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "运行环境",
+          "text": "Dopamine 无根（rootless）"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "依赖",
+          "text": "CCSupport · PreferenceLoader"
         },
         {
           "class": "DepictionTableTextView",
