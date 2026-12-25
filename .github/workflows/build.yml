@@ -6,6 +6,9 @@ on:
     paths:
       - 'debs/**'
       - 'ghost/**'
+      - 'depiction/**'
+      - 'icons/**'
+      - 'shots/**'
       - 'scripts/**'
       - '.github/workflows/build.yml'
   workflow_dispatch:
