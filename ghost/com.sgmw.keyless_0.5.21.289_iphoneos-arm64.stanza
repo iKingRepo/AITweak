@@ -22,6 +22,7 @@ Description: 五菱/宝骏无感车控 — 靠近即解锁、离车即上锁，�
  外观支持 系统 / 深色 / 淡色 三档，首页地图卡与地图页可各自独立设置。
 Maintainer: iKingRepo
 Author: iKingRepo
+SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.sgmw.keyless.json
 Section: Tweaks
 Architecture: iphoneos-arm64
 Version: 0.5.21.289
