@@ -27,7 +27,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "#### 五菱/宝骏无感车控 — 靠近即解锁、离车即上锁，全程不用掏手机。\n\nSpringBoard 常驻自主运行，锁屏状态下同样生效。定位、蓝牙与车辆状态三端同源，无需打开 App 即可完成无感控制。\n\nDopamine 无根（rootless）越狱包，需已安装 CCSupport 与 PreferenceLoader。"
+          "markdown": "#### 五菱/宝骏无感车控 — 靠近即解锁、离车即上锁，全程不用掏手机。\n\nSpringBoard 常驻自主运行，锁屏状态下同样生效。定位、蓝牙与车辆状态三端同源，无需打开 App 即可完成无感控制。"
         },
         {
           "class": "DepictionMarkdownView",
@@ -35,7 +35,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "#### 首次使用\n\n安装后打开「设置 → SGMW Keyless」→ 绑定车辆 → 开启「无感」开关，并按提示授予定位与通知权限。也可在桌面 App 中查看车况、地图与日志。"
+          "markdown": "#### 首次使用\n\n1. 安装 **五菱汽车** App\n2. 打开 **SGMW Keyless**\n3. 点「启动」，打开 **HTTP** 与 **MQTT**\n4. 到车边绑定蓝牙"
         },
         {
           "class": "DepictionSeparatorView"
@@ -53,16 +53,6 @@
           "class": "DepictionTableTextView",
           "title": "支持系统",
           "text": "iOS 15.0+"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "运行环境",
-          "text": "Dopamine 无根（rootless）"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "依赖",
-          "text": "CCSupport · PreferenceLoader"
         },
         {
           "class": "DepictionTableTextView",
