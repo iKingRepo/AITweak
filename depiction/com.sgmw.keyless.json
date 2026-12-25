@@ -35,7 +35,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "#### 首次使用\n\n1. 安装 **五菱汽车** App\n2. 打开 **SGMW Keyless**\n3. 点「启动」，打开 **HTTP** 与 **MQTT**\n4. 到车边绑定蓝牙"
+          "markdown": "#### 首次使用\n\n1. 安装 **五菱汽车** App\n2. 打开 **SGMW Keyless**\n3. 点「启动」，打开 **HTTP** 与 **MQTT**\n4. 到车边绑定蓝牙\n\n绑定后请根据自身环境调整蓝牙信号阈值（解锁 / 上锁 dBm）。"
         },
         {
           "class": "DepictionSeparatorView"
@@ -74,14 +74,14 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "#### 0.5.21.218 – 0.5.21.284 · 全新 UI 改版\n- 首页改为卡片式摘要布局：快捷控车 / 无感 / 凭据 / 状态 / 日志 / 锁屏卡片\n- 全局「描边悬浮玻璃」皮肤与毛玻璃导航栏，深色 / 浅色双模自适应\n- 全站光晕、卡片悬浮与胶囊统一，120Hz 流畅度专项优化\n- 控制中心与子页视觉对齐首页"
+          "markdown": "#### 0.5.21.251 · 2026-10-15\n- 首页地图卡改为实时 MKMapView，坐标精度保持 1 米"
         },
         {
           "class": "DepictionSeparatorView"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "#### 0.5.21.251 · 2026-10-15\n- 首页地图卡改为实时 MKMapView，坐标精度保持 1 米"
+          "markdown": "#### 0.5.21.218 · 2026-10-11 · 全新 UI 改版\n- 首页改为卡片式摘要布局：快捷控车 / 无感 / 凭据 / 状态 / 日志 / 锁屏卡片\n- 子页模块容器、弹层、按钮统一到首页观感\n- App 内全局「描边悬浮玻璃」皮肤，深色 / 浅色双模自适应\n- 毛玻璃导航栏与全站卡片光晕、胶囊、布局统一\n- 120Hz 流畅度专项优化"
         },
         {
           "class": "DepictionSeparatorView"
