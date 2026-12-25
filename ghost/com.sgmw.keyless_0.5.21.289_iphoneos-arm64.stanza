@@ -1,6 +1,6 @@
 Package: com.sgmw.keyless
 Name: SGMW Keyless
-Depends: firmware (>= 15.0)
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport, firmware (>= 15.0)
 Description: 五菱/宝骏无感车控 — 靠近即解锁、离车即上锁，全程不用掏手机。
  .
  SpringBoard 常驻自主运行，锁屏状态下同样生效。定位、蓝牙与车辆状态三端同源，无需打开 App 即可完成无感控制。
