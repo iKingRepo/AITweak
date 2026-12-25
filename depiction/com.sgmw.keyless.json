@@ -1,0 +1,122 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.1",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 五菱/宝骏无感车控 — 靠近即解锁、离车即上锁，全程不用掏手机。\n\nSpringBoard 常驻自主运行，锁屏状态下同样生效。定位、蓝牙与车辆状态三端同源，无需打开 App 即可完成无感控制。"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **无感控车**：蓝牙扫描 + RSSI 距离裁决 + E300 数字钥匙鉴权 + 自动/手动锁解一体\n- **车况同步**：HTTP / MQTT 双通道按需同步电量、续航、车门、胎压、空调\n- **位置与围栏**：原生地理围栏 + 离车距离账本，地图页实时跟随与罗盘视角\n- **锁屏卡片**：锁屏界面直接展示离车距离、围栏状态与车辆位置\n- **快捷面板**：桌面 App 与悬浮快捷面板一键控车，支持长按呼出\n- **配置与诊断**：围栏半径、外观档、卡片位置全量可调；内置调试导出与帧率实测"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "信息"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "维护作者",
+          "text": "iKingRepo"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "支持系统",
+          "text": "iOS 15.0+"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "最后更新",
+          "text": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.289 · 2026-11-26\n- 修复锁屏状态下 BLE pending 连接长期占用，导致「锁屏不解锁、亮屏才解锁」\n- 亮屏补做挂起连接探测，信号空窗后自动重武装并加入 60 秒冷却\n- 设置页「锁屏补偿 dB」改用兼容的月亮图标"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.253 – 0.5.21.288 · 2026-10-15 – 10-19\n- 120Hz 流畅度专项：消除嵌套滚动、离屏阴影与常驻定时器等掉帧根因\n- 全站光晕与毛玻璃观感统一，深色/浅色双模自适应\n- 包体瘦身与二维码恢复"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.240 · 2026-10-14\n- 修复地图卡截断与白闪\n- 首页滚动掉帧根治"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.230 · 2026-10-12\n- 地图三修：不闪、圈内变黄、返回不停航向\n- 卡片高度平齐、日志真实条数"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.220 · 2026-10-11\n- 首页明暗自适应（两套配色）\n- 卡片可点、距离同源、滑块防误触"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.210 – 0.5.21.225 · 2026-10-07 – 10-12\n- 回退无感页手势独占，修复滑杆到圈外不弹离开横幅，车昵称跟随官方 App\n- 修复重启后锁屏卡乱冒\n- 修复地图一直闪与滚动跳顶"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.170 – 0.5.21.205 · 2026-09-25 – 10-04\n- 围栏活跃心跳、连接态复评与 RSSI 留痕\n- 锁屏解锁修复，背光判断改用 screenIsOn"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.130 – 0.5.21.150 · 2026-09-11 – 09-21\n- 新增原生 MapKit 地图与动态围栏缩放\n- 出圈迟滞 30 米 + 陈旧样本过滤"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.110 – 0.5.21.120 · 2026-09-09 – 09-10\n- 无感鉴权冷启动单次认证\n- 移除运行期权限改写"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.39 · 2026-08-23\n- 控制中心车门控制\n- 移除上电启动"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 0.5.21.7 及更早 · 2026-08\n- 无感控车核心：蓝牙扫描 + RSSI 距离裁决 + E300 数字钥匙鉴权 + 自动锁解"
+        }
+      ]
+    }
+  ]
+}
