@@ -62,7 +62,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "最后更新",
-          "text": "2026-12-24"
+          "text": "2026-12-26"
         }
       ]
     },
@@ -70,6 +70,13 @@
       "class": "DepictionStackView",
       "tabname": "更新日志",
       "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "#### 1.1.3 · 2026-12-26\n- 修复插件宿主 `exit status 138`（SIGBUS）：iOS 下 V8 JIT 的 code page 会被系统回收，引擎环境强制 `NODE_OPTIONS=--jitless`（日志出现 `disabling flag --expose_wasm` 即生效标志）\n- 修复 `MaxListenersExceededWarning`（11 abort listeners）：插件宿主把 20 个 provider 的 abort 监听挂到同一个共享信号上，shim 钩 `EventTarget.prototype.addEventListener` 对 `AbortSignal` 放开上限\n- 修复 `fetch` abort 监听器泄漏：请求正常结束、重定向、SSE 收尾与出错路径都会清理监听（`cleanupAbort`）\n- 豆包工作登录打通：内嵌 WKWebView 登录页直接抓取 `.doubao.com` Cookie，不再依赖桌面 Chrome / CDP"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionMarkdownView",
           "markdown": "#### 1.1.2 · 2026-12-24\n- 修复插件卸载失败：引擎执行 `bun remove` 时被当成脚本路径（`ERR_MODULE_NOT_FOUND .../plugins/remove`），旧版目录残留、重装仍是旧版\n- postinst 自动给 `bun-shim` 补 `remove|uninstall|rm` 分支（幂等，原文件自动备份），重装 deb 不会丢"
