@@ -21,6 +21,10 @@ for f in debs/*.deb; do
   NAME=$(basename "$f")
   [ "$NAME" = "*" ] && continue
   SIZE=$(wc -c < "$f" | tr -d ' ')
+  URL_OVERRIDE=""
+  if [ -f scripts/debs-urls.txt ]; then
+    URL_OVERRIDE=$(awk -F '\t' -v n="$NAME" '$1==n {print $2; exit}' scripts/debs-urls.txt)
+  fi
   MD5=$(md5sum "$f" | awk '{print $1}')
   SHA1=$(sha1sum "$f" | awk '{print $1}')
   SHA256=$(sha256sum "$f" | awk '{print $1}')
@@ -33,7 +37,11 @@ for f in debs/*.deb; do
 
   {
     cat "$TMP/ctl/control"
-    printf 'Filename: debs/%s\n' "$NAME"
+    if [ -n "$URL_OVERRIDE" ]; then
+      printf 'Filename: %s\n' "$URL_OVERRIDE"
+    else
+      printf 'Filename: debs/%s\n' "$NAME"
+    fi
     printf 'Size: %s\n' "$SIZE"
     printf 'MD5sum: %s\n' "$MD5"
     printf 'SHA1: %s\n' "$SHA1"

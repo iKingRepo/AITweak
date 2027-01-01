@@ -10,6 +10,7 @@ on:
       - 'icons/**'
       - 'shots/**'
       - 'scripts/**'
+      - 'CydiaIcon*.png'
       - '.github/workflows/build.yml'
   workflow_dispatch:
 

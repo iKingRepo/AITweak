@@ -1,0 +1,2 @@
+com.sgmw.keyless_1.0.0_iphoneos-arm64.deb	https://github.com/iKingRepo/AITweak/releases/download/sgmw-keyless-1.0.0/com.sgmw.keyless_1.0.0_iphoneos-arm64.deb
+com.sgmw.keyless_1.0.0_iphoneos-arm64e.deb	https://github.com/iKingRepo/AITweak/releases/download/sgmw-keyless-1.0.0/com.sgmw.keyless_1.0.0_iphoneos-arm64e.deb
