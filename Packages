@@ -234,13 +234,13 @@ Description: 转转内悬浮筛机：自动遍历商品详情，按 iOS 系统�
 Maintainer: iKing
 Author: iKing
 Section: Tweaks
-Icon: https://ikingrepo.github.io/AITweak/CydiaIcon.png
+Icon: https://ikingrepo.github.io/AITweak/icons/zzfilter.png
 SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.zz.filter.json
 Filename: debs/com.zz.filter_10.1.1_iphoneos-arm64.deb
-Size: 262448
-MD5sum: ef34fef48fc40f489c1bede0d39d2fa6
-SHA1: 5e0fe3cd2435c17a3490092c43dd6f38e69de5fd
-SHA256: e79883689c078b6168cdb1cb862fd516cd64f8746e5edb60cbfc3d6566676bfe
+Size: 262472
+MD5sum: d66866faa15f5519bbd4c9d75ce80767
+SHA1: 6ae35a752d51f1a5423ed8a72a702858d2c6a4c0
+SHA256: cb6b6bb11ad755f695278fb7e523bb334540fa567dea4bac8ddafc6bcd86596b
 Source: AI Tweak
 
 Package: com.zz.filter
@@ -251,13 +251,13 @@ Description: 转转内悬浮筛机：自动遍历商品详情，按 iOS 系统�
 Maintainer: iKing
 Author: iKing
 Section: Tweaks
-Icon: https://ikingrepo.github.io/AITweak/CydiaIcon.png
+Icon: https://ikingrepo.github.io/AITweak/icons/zzfilter.png
 SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.zz.filter.json
 Filename: debs/com.zz.filter_10.1.1_iphoneos-arm64e.deb
-Size: 262140
-MD5sum: 03f028a1b956df02db0bfdbeb5e8577b
-SHA1: a77f873e8852ca465815b064f65dc29f36c3ea70
-SHA256: c3611b7b90be4b9afb90378d0845f1e5731d838d6a47cbd6e2d4f1b995fb707a
+Size: 262292
+MD5sum: a8681378db22e4d7e40ef44d1fef6475
+SHA1: e569105b799dbfa1ca380844377bcb2e17775751
+SHA256: 5a97bde10fbb15238ee5db836eeecded1483ca0d4a6128fdc0b579ffd7391e0f
 Source: AI Tweak
 
 Package: nodejs22-ios-roothide
