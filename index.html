@@ -142,6 +142,7 @@
       <button class="btn small ghost" id="copyBtn" type="button">复制</button>
     </div>
     <a class="btn primary" id="sileoBtn" href="sileo://source/https://ikingrepo.github.io/AITweak/">在 Sileo 中添加源</a>
+    <a class="btn primary" id="irisinBtn" style="margin-top:8px;" href="irisin://repository/add?url=https%3A%2F%2Fikingrepo.github.io%2FAITweak%2F">在 Irisin 中添加源</a>
     <p class="hint">Zebra / Cydia 用户请复制上方地址手动添加 · 支持 iOS 14+ · 有根 / 无根 / 隐根 · iphoneos-arm / arm64 / arm64e</p>
   </section>
 
@@ -235,7 +236,7 @@
             '<div class="pkg-title">' + esc(p.name) + '<span class="ver">v' + esc(p.version) + '</span></div>' +
             '<div class="pkg-id">' + esc(p.id) + '</div>' +
             '<p class="pkg-desc">' + esc(p.desc) + '</p>' +
-            '<div class="dl">' + dl + '<a class="chip" href="sileo://package/' + encodeURIComponent(p.id) + '">在 Sileo 中打开</a></div>' +
+            '<div class="dl">' + dl + '<a class="chip" href="sileo://package/' + encodeURIComponent(p.id) + '">在 Sileo 中打开</a>' + '<a class="chip" href="irisin://package/' + encodeURIComponent(p.id) + '">在 Irisin 中打开</a></div>' +
           '</div>' +
         '</div>' +
         '<div class="shots pkg-shots" data-idx="' + idx + '"></div>' +

@@ -182,7 +182,7 @@ SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.sgmw.keyless.j
 Architecture: iphoneos-arm64
 Version: 1.0.0
 Installed-Size: 51384
-Filename: debs/com.sgmw.keyless_1.0.0_iphoneos-arm64.deb
+Filename: https://github.com/iKingRepo/AITweak/releases/download/sgmw-keyless-1.0.0/com.sgmw.keyless_1.0.0_iphoneos-arm64.deb
 Size: 10109322
 MD5sum: eb2307fa0d380d7d142b4c7506bdfa16
 SHA1: 598b9465527792958b620ef5d2e1d140685c999a
@@ -219,7 +219,7 @@ SileoDepiction: https://ikingrepo.github.io/AITweak/depiction/com.sgmw.keyless.j
 Architecture: iphoneos-arm64e
 Version: 1.0.0
 Installed-Size: 51360
-Filename: debs/com.sgmw.keyless_1.0.0_iphoneos-arm64e.deb
+Filename: https://github.com/iKingRepo/AITweak/releases/download/sgmw-keyless-1.0.0/com.sgmw.keyless_1.0.0_iphoneos-arm64e.deb
 Size: 10102352
 MD5sum: 2aa411d6d2e2b06a3efd2fa1b30d94b7
 SHA1: c09a661da1d0c36315a754661cc22ae83c216e1a
